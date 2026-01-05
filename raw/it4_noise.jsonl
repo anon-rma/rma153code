@@ -1,0 +1,84 @@
+{"new_query": "Merge the files you previewed to a PDF named \"PreviewBundle.pdf.\"", "diff": "omitted syllable: original 'into' changed to 'to'"}
+{"new_query": "Please create a new image file from the selected images and naem it 'BatchUpload.jpg'.", "diff": "single typo: 'name' was changed to 'naem'"}
+{"new_query": "Save that report as a knew PDF document named AnnualReportCopy.pdf.", "diff": "homophone substitution: 'new' replaced with 'knew'"}
+{"new_query": "Please combine those clips into a audio file named CombinedClips.mp3.", "diff": "Omitted syllable: the word 'new' was omitted."}
+{"new_query": "Please create a new ZIP archive named WebAssets.zip containing these webb assets.", "diff": "Single typo: 'web' was changed to 'webb'."}
+{"new_query": "Please edit the PDF to add paymnet terms at the end.", "diff": "single typo: ‘payment’ was changed to ‘paymnet’"}
+{"new_query": "Could you update the settings.xml file to include defalt configurations for the database and API endpoints?", "diff": "Single typo: 'default' was misspelled as 'defalt'."}
+{"new_query": "Could you crop the intro_video.mp4 video to a 16:9 aspect raito?", "diff": "typo: 'ratio' changed to 'raito'"}
+{"new_query": "Could you add a tile slide to DraftDeck.pptx, please?", "diff": "homophone substitution: ‘tile’ for ‘title’"}
+{"new_query": "Could you edit the deck too include a title slide?", "diff": "homophone substitution: 'to' was changed to 'too'"}
+{"new_query": "Can you show me some other ringtone optios besides this one?", "diff": "single typo: 'options' was changed to 'optios'"}
+{"new_query": "Could I choose a diffent ringtone instead of fall_asleep.m4r?", "diff": "omitted syllable; 'different' was rendered as 'diffent'"}
+{"new_query": "Can I choose a different tune instead of beets.flac?", "diff": "Homophone substitution: 'beats.flac' mis-transcribed as 'beets.flac'"}
+{"new_query": "What other audio items are availble besides item 250?", "diff": "Typo: 'available' was misspelled as 'availble'."}
+{"new_query": "Can you show me some other ringtone optins?", "diff": "single typo: ‘optins’ instead of ‘options’"}
+{"new_query": "Could you ad an event there titled 'Acropolis Visit' with the description 'Tour the ancient site' next Saturday from 10:00 AM to 12:00 PM?", "diff": "Single typo: 'ad' instead of 'add'"}
+{"new_query": "Could you please plan a five-hour hike at the Great Wall of China (Huairou District, 40.4319° N, 116.5704° E) on May 1st, starting at 8:00 AM? Title it 'Grate Wall Hike' and describe it as 'A hiking session along the Great Wall.'", "diff": "Homophone substitution: 'Great' was replaced with 'Grate' in the title."}
+{"new_query": "Could you plan an event titled “Burj Khalifa Visit” for this Saturday from 5:00 PM to 7:00 PM, with the description “Sunset observation dock” at the Burj Khalifa?", "diff": "Homophone substitution: changed 'deck' to 'dock'."}
+{"new_query": "Schedule a Coloseum tour for tomorrow at 10 AM, lasting two hours, with the description “Tour the ancient amphitheater.”", "diff": "Typo: 'Coloseum' was used instead of 'Colosseum'."}
+{"new_query": "Please plan a trip two the Smithsonian National Zoo next Saturday from 10:00 AM to 1:00 PM, titled \"Zoo Visit,\" with the description \"Family outing to the Smithsonian National Zoo.\"", "diff": "homophone substitution: replaced 'to' with 'two'"}
+{"new_query": "Show my curent alarms.", "diff": "Typo: 'current' was misspelled as 'curent'."}
+{"new_query": "What alarms do I have set on my devcie?", "diff": "typo: 'device' was modified to 'devcie'"}
+{"new_query": "Could you show me all my scheduled alarms so I can conform the one set for 8:00 AM?", "diff": "Homophone substitution: 'confirm' was replaced with 'conform'."}
+{"new_query": "Could you list all my alrams?", "diff": "Typo: 'alarms' changed to 'alrams'."}
+{"new_query": "Could you show me dose alarms?", "diff": "Homophone substitution: 'those' changed to 'dose'."}
+{"new_query": "How much time is left on taht timer?", "diff": "single typo: 'that' was mistyped as 'taht'"}
+{"new_query": "Could you show me all my currently running slient timers?", "diff": "single typo: 'silent' was transcribed as 'slient'."}
+{"new_query": "Could you show me that tider?", "diff": "Single typo: 'timer' was changed to 'tider'."}
+{"new_query": "Can you show me the knew countdown?", "diff": "homophone substitution: 'new' → 'knew'"}
+{"new_query": "Shoe me the Focus Session timer.", "diff": "homophone substitution: replaced 'Show' with 'Shoe'"}
+{"new_query": "Show me my call histroy", "diff": "Typo: ‘history’ changed to ‘histroy’"}
+{"new_query": "Show me my recnt calls", "diff": "Typo: 'recent' was transcribed as 'recnt' (missing the 'e')"}
+{"new_query": "Could you show me my call story since I pinged the operator?", "diff": "omitted syllable: ‘history’ was rendered as ‘story’"}
+{"new_query": "Could you show me my mist and outgoing calls?", "diff": "homophone substitution: 'mist' for original 'missed'"}
+{"new_query": "Show me my call lok so I can verify the helpline call.", "diff": "Typo: 'log' was modified to 'lok'."}
+{"new_query": "Could you pull up the contact card, please?", "diff": "Omitted the word 'full'."}
+{"new_query": "Show me Lucas right’s contact details.", "diff": "Homophone substitution: replaced 'Wright’s' with 'right’s'"}
+{"new_query": "Could you show me the detials for that contact?", "diff": "Typo: 'detials' instead of 'details'"}
+{"new_query": "Please show me the details four that contact.", "diff": "homophone substitution: 'for' was replaced with 'four'"}
+{"new_query": "Can you show me her updated contat information?", "diff": "single typo: 'contact' was transcribed as 'contat'"}
+{"new_query": "Could you show me taht event?", "diff": "single typo: 'taht' instead of 'that'"}
+{"new_query": "Could you show me the booking details four the 'Photography Class'?", "diff": "Applied homophone substitution: changed 'for' to 'four'."}
+{"new_query": "Open the details for my Denitst Check-Up appointment.", "diff": "single typo on 'Dentist', changed to 'Denitst'"}
+{"new_query": "Could you open the details of the Physics Group sudy session?", "diff": "Typo: 'study' was changed to 'sudy'"}
+{"new_query": "Could you shoe me the appointment event?", "diff": "homophone substitution: 'show' was replaced with 'shoe'"}
+{"new_query": "What songs are in the 'Hotel Californa' playlist?", "diff": "omitted syllable: 'California' changed to 'Californa' (omitted the 'i')"}
+{"new_query": "Could you list the songs in the defualt playlist?", "diff": "typo applied to the word 'default', changed to 'defualt'"}
+{"new_query": "Can you show me witch songs are in this playlist?", "diff": "homophone substitution: 'which' was replaced with 'witch'"}
+{"new_query": "Show me the trax in the 'Shape of You' playlist.", "diff": "homophone substitution; replaced 'tracks' with 'trax'"}
+{"new_query": "What songs are in the currant playlist?", "diff": "homophone substitution: replaced 'current' with 'currant'"}
+{"new_query": "Can you show me my recnet apps?", "diff": "single typo: 'recnet' instead of 'recent'"}
+{"new_query": "Which aps have I recently used?", "diff": "single typo: 'apps' was modified to 'aps'"}
+{"new_query": "Show me the apps I've uesd recently.", "diff": "Typo: 'used' was mistyped as 'uesd'"}
+{"new_query": "Show my recnt apps.", "diff": "single typo: 'recent' was misspelled as 'recnt'"}
+{"new_query": "Which apps have I recenly opened?", "diff": "typo: 'recently'→'recenly'"}
+{"new_query": "Show me my sent emials", "diff": "single typo: 'emails' → 'emials'"}
+{"new_query": "Show me the emais I just sent", "diff": "Type: single typo; original value: emails"}
+{"new_query": "Show me my scent emails", "diff": "homophone substitution: 'sent' → 'scent'"}
+{"new_query": "Could you show me my Sent Male folder?", "diff": "homophone substitution: 'mail' -> 'male'"}
+{"new_query": "Show my sent mesages.", "diff": "Typo: misspelled 'messages' as 'mesages'."}
+{"new_query": "Show me the reminder I just scent to John.", "diff": "Homophone substitution: 'sent' -> 'scent'"}
+{"new_query": "Please show me my sent messages, includng the one where I sent the PDF report to the CFO.", "diff": "omitted syllable in 'including' (original: including)"}
+{"new_query": "Can you show me the mesages I just sent to my colleague?", "diff": "typo: 'messages' was misspelled as 'mesages'"}
+{"new_query": "Show me the request I just scent to my neighbor.", "diff": "Homophone substitution: replaced 'sent' with 'scent'."}
+{"new_query": "Which webistes have I visited recently?", "diff": "Typo: 'websites' was misspelled as 'webistes'."}
+{"new_query": "Could you show me my browsing histroy?", "diff": "Typo: 'history' -> 'histroy'"}
+{"new_query": "Can you show me my browsing histroy?", "diff": "Typo: 'history' was misspelled as 'histroy'"}
+{"new_query": "Could you shoe me my recent browsing history?", "diff": "Homophone substitution: 'shoe' substituted for 'show'."}
+{"new_query": "Show me my recent web actvity.", "diff": "single typo: 'activity' -> 'actvity'"}
+{"new_query": "Could you play that trak on Spotify?", "diff": "single typo: 'track' was mis-transcribed as 'trak'"}
+{"new_query": "Play that peace.", "diff": "homophone substitution: ‘piece’ → ‘peace’"}
+{"new_query": "Could you paly 'Marry You', please?", "diff": "single typo: 'play' → 'paly'"}
+{"new_query": "Please play the first peace.", "diff": "Homophone substitution: 'piece' was replaced with 'peace'."}
+{"new_query": "Could you ply that track, please?", "diff": "omitted syllable: 'play' misrecognized as 'ply' (original 'play')"}
+{"new_query": "Play the mooted game trailer.", "diff": "homophone substitution: 'muted' changed to 'mooted'"}
+{"new_query": "Play the mute news report.", "diff": "omitted syllable: original word 'muted' was transcribed as 'mute'"}
+{"new_query": "Could you play that video four me?", "diff": "homophone substitution: 'for' was replaced with 'four'"}
+{"new_query": "Please play the edited tuorial clip.", "diff": "Typo: 'tutorial' was misspelled as 'tuorial' by omitting the second 't'."}
+{"new_query": "Could you play the smaple video for me?", "diff": "typo in 'sample' (transposed letters: 'sample' → 'smaple')"}
+{"new_query": "Could you show me ware that address is on the map?", "diff": "homophone substitution: 'where' changed to 'ware'"}
+{"new_query": "Can you locate that addess for me?", "diff": "Omitted syllable in 'address' (original: 'address')"}
+{"new_query": "What’s the adress of the Community Center?", "diff": "single typo: 'address' changed to 'adress' (one 'd' removed)"}
+{"new_query": "Can you show me where that addres is on the map?", "diff": "Typo: 'address' was misspelled as 'addres'."}
+{"new_query": "Where is the event located exacty?", "diff": "single typo: 'exactly' was misspelled as 'exacty'"}

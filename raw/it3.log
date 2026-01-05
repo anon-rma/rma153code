@@ -1,0 +1,542 @@
+[Row    0]
+  query     → Save that clip to a new MP4 file named TrimmedClip.mp4
+  new_query → Save that clip as a new MP4 file named TrimmedClip.mp4
+  rewrited_query      → Save the video at content://temp/videos/clip_for_trimming.mp4 to a new MP4 file named TrimmedClip.mp4
+  new_rewrited_query  → Save the video clip located at content://temp/videos/clip_for_trimming.mp4 as a new MP4 file named TrimmedClip.mp4
+
+[Row    1]
+  query     → Create a new one named MyNote.txt
+  new_query → Create a new file named MyNote.txt
+  rewrited_query      → Create a new document named MyNote.txt
+  new_rewrited_query  → Please create a new document named MyNote.txt
+
+[Row    2]
+  query     → Create a new one named Photo.jpg
+  new_query → Could you create a new image file named Photo.jpg?
+  rewrited_query      → Create a new document named Photo.jpg
+  new_rewrited_query  → Create a new image file named Photo.jpg.
+
+[Row    3]
+  query     → Create a new PDF document named annual_report_annotated.pdf to annotate that report
+  new_query → Could you create a new PDF named annual_report_annotated.pdf so I can annotate the report?
+  rewrited_query      → Create a new PDF document named annual_report_annotated.pdf to annotate the report content://docs/annual_report.pdf
+  new_rewrited_query  → Please create a new PDF named annual_report_annotated.pdf for annotating the report at content://docs/annual_report.pdf.
+
+[Row    4]
+  query     → Create a new PDF document to outline those AVI videos, named HighlightReelPlan.pdf
+  new_query → Please create a PDF named "HighlightReelPlan.pdf" that outlines the selected AVI videos.
+  rewrited_query      → Create a new PDF document to outline the selected AVI videos, named HighlightReelPlan.pdf
+  new_rewrited_query  → Please generate a PDF called "HighlightReelPlan.pdf" summarizing the selected AVI videos.
+
+[Row    5]
+  query     → Edit that PDF invoice to add our company logo at the top.
+  new_query → Could you edit that PDF invoice and add our company logo at the top?
+  rewrited_query      → Edit content://documents/Invoice_March2024.pdf to add our company logo at the top.
+  new_rewrited_query  → Please edit content://documents/Invoice_March2024.pdf and add our company logo at the top.
+
+[Row    6]
+  query     → Add a grid overlay to that BMP image.
+  new_query → Could you please add a grid overlay to the BMP image at content://documents/canvas.bmp?
+  rewrited_query      → Add a grid overlay to content://documents/canvas.bmp.
+  new_rewrited_query  → Please add a grid overlay to the BMP image at content://documents/canvas.bmp.
+
+[Row    7]
+  query     → Edit that video to add a 3-second fade-in effect.
+  new_query → Please add a 3-second fade-in effect to the intro_video.mp4 file.
+  rewrited_query      → Edit content://videos/intro_video.mp4 to add a 3-second fade-in effect.
+  new_rewrited_query  → Add a 3-second fade-in effect to intro_video.mp4.
+
+[Row    8]
+  query     → Edit that spreadsheet to add a new worksheet named Summary with Q2 budget data.
+  new_query → Could you edit the Budget.xlsx spreadsheet and add a new worksheet called “Summary” with the Q2 budget data?
+  rewrited_query      → Edit content://documents/Budget.xlsx to add a new worksheet named Summary with Q2 budget data.
+  new_rewrited_query  → Edit the file content://documents/Budget.xlsx to add a new worksheet named “Summary” containing the Q2 budget data.
+
+[Row    9]
+  query     → Modify that icon to change its color to blue.
+  new_query → Could you modify the icon so its color is blue?
+  rewrited_query      → Modify content://documents/icon.svg to change its color to blue.
+  new_rewrited_query  → Please update content://documents/icon.svg so the icon is blue.
+
+[Row   10]
+  query     → Show me a list of ringtones instead of that incoming ringtone.
+  new_query → Could you show me a list of available ringtones instead of using the current incoming ringtone?
+  rewrited_query      → Show me a list of ringtones instead of the incoming ringtone content://media/internal/audio/media/30.
+  new_rewrited_query  → Could you display a list of available ringtones rather than using content://media/internal/audio/media/30 as the incoming ringtone?
+
+[Row   11]
+  query     → Could you let me choose a different ringtone instead of this one?
+  new_query → Could you help me choose a different ringtone?
+  rewrited_query      → Could you let me choose a different ringtone instead of content://media/external/audio/media/305?
+  new_rewrited_query  → Could you help me choose a different ringtone instead of the current one (content://media/external/audio/media/305)?
+
+[Row   12]
+  query     → I’d like to browse different tones rather than that audio item 400.
+  new_query → Could I browse other ringtones instead of audio item 400?
+  rewrited_query      → I’d like to browse different tones rather than audio item 400.
+  new_rewrited_query  → Could I browse other ringtones instead of audio item 400?
+
+[Row   13]
+  query     → Pick a different ringtone than that classic tone
+  new_query → Could you pick a different ringtone than the classic one?
+  rewrited_query      → Pick a different ringtone than the classic tone at content://media/internal/audio/media/12
+  new_rewrited_query  → Please choose a different ringtone instead of the current 'classic' tone (content://media/internal/audio/media/12).
+
+[Row   14]
+  query     → Show me additional ringtones apart from this default one
+  new_query → Can you show me some other ringtones besides the default one?
+  rewrited_query      → Show me additional ringtones apart from content://media/external/audio/media/45
+  new_rewrited_query  → Can you show me other ringtones besides content://media/external/audio/media/45?
+
+[Row   15]
+  query     → Add an event titled 'Prescription Pickup' there tomorrow at 3pm with description 'Pick up prescription' lasting one hour.
+  new_query → Could you add an event titled 'Prescription Pickup' at Green Cross Pharmacy tomorrow at 3 PM? Make it one hour long and include the description 'Pick up prescription'.
+  rewrited_query      → Add an event titled 'Prescription Pickup' at Green Cross Pharmacy at 123 Main St tomorrow at 3pm with description 'Pick up prescription' lasting one hour.
+  new_rewrited_query  → Schedule an event called 'Prescription Pickup' at Green Cross Pharmacy (123 Main St) tomorrow at 3 PM, lasting one hour with the description 'Pick up prescription'.
+
+[Row   16]
+  query     → Create an event at that place for a sunset outing on June 10 from 6 PM to 7 PM
+  new_query → Could you set up a sunset outing event at the Sydney Opera House on June 10 from 6 PM to 7 PM?
+  rewrited_query      → Create an event at Bennelong Point, Sydney NSW 2000, Australia for a sunset outing on June 10 from 6 PM to 7 PM
+  new_rewrited_query  → Create a sunset outing event at Bennelong Point, Sydney NSW 2000, Australia, on June 10 from 6 PM to 7 PM.
+
+[Row   17]
+  query     → Schedule a summit hike there on August 1st from 6 AM to 6 PM titled Mt. Fuji Summit Hike with a full-day climb from the peak.
+  new_query → Plan a day hike to the summit of Mount Fuji on August 1st from 6 AM to 6 PM, titled "Mt. Fuji Summit Hike".
+  rewrited_query      → Schedule a summit hike at 35.3606° N, 138.7274° E on August 1st from 6 AM to 6 PM titled Mt. Fuji Summit Hike with a full-day climb from the peak.
+  new_rewrited_query  → Plan a day hike to the summit of Mount Fuji (35.3606° N, 138.7274° E) on August 1st from 6 AM to 6 PM, titled "Mt. Fuji Summit Hike".
+
+[Row   18]
+  query     → Add an event titled 'White House Tour' there next Monday at 2pm with description 'Guided tour' lasting two hours.
+  new_query → Please add an event titled 'White House Tour' next Monday at 2 PM at 1600 Pennsylvania Avenue NW, Washington, DC 20500, with the description 'Guided tour' and a duration of two hours.
+  rewrited_query      → Add an event titled 'White House Tour' at 1600 Pennsylvania Avenue NW, Washington, DC 20500, USA next Monday at 2pm with description 'Guided tour' lasting two hours.
+  new_rewrited_query  → Add an event titled 'White House Tour' at 1600 Pennsylvania Avenue NW, Washington, DC 20500 next Monday at 2 PM, with the description 'Guided tour' lasting two hours.
+
+[Row   19]
+  query     → Schedule a sunrise hike at that location this Saturday from 6 AM to 8 AM
+  new_query → Schedule a sunrise hike at that location for this Saturday morning, from 6:00 AM to 8:00 AM.
+  rewrited_query      → Schedule a sunrise hike at 3.0674° S, 37.3556° E this Saturday from 6:00 to 8:00
+  new_rewrited_query  → Schedule a sunrise hike at 3.0674° S, 37.3556° E for this Saturday morning, from 6:00 AM to 8:00 AM.
+
+[Row   20]
+  query     → List all my alarms.
+  new_query → Could you list all of my alarms?
+  rewrited_query      → List all alarms.
+  new_rewrited_query  → List all my alarms.
+
+[Row   21]
+  query     → Show these alarms
+  new_query → Show me my alarms
+  rewrited_query      → Show the alarms including Alarm 3 set to 6:00 AM, Monday through Friday
+  new_rewrited_query  → Show me my alarms, including Alarm 3 set for 6:00 AM Monday through Friday
+
+[Row   22]
+  query     → Show those alarms
+  new_query → Can you show me my alarms?
+  rewrited_query      → Show the alarms including Alarm 13 set to 9:45 PM and silent
+  new_rewrited_query  → Show me all my alarms, including Alarm 13 at 9:45 PM on silent.
+
+[Row   23]
+  query     → Display the alarms I've created.
+  new_query → Show me the alarms I’ve set.
+  rewrited_query      → Display alarms.
+  new_rewrited_query  → Show my alarms.
+
+[Row   24]
+  query     → Show the alarm I just set.
+  new_query → Can you show me the alarm I just set?
+  rewrited_query      → Show the alarm set for 3:00 PM on Wednesday: Coffee break.
+  new_rewrited_query  → Show me the alarm I set for 3:00 PM next Wednesday named 'Coffee break.'
+
+[Row   25]
+  query     → Show me that meeting reminder timer.
+  new_query → Could you show me the meeting reminder timer I set for 1 hour and 30 minutes?
+  rewrited_query      → Show me the 1-hour 30-minute timer labeled 'Meeting Reminder'.
+  new_rewrited_query  → Could you show me the timer labeled 'Meeting Reminder' set for 1 hour and 30 minutes?
+
+[Row   26]
+  query     → List my timers, including that session timer.
+  new_query → Could you list all my timers, including the 30-minute timer named “session”?
+  rewrited_query      → List my timers, including the 30-minute session timer.
+  new_rewrited_query  → List all my timers, including the 30-minute timer named “session”.
+
+[Row   27]
+  query     → Show all active timers including that baking bread timer.
+  new_query → Show all active timers, including the one set for baking bread.
+  rewrited_query      → Show all active timers including the 25-minute baking bread timer.
+  new_rewrited_query  → Show all active timers, including the 25-minute timer set for baking bread.
+
+[Row   28]
+  query     → Show that countdown I started silently.
+  new_query → Show me the countdown I started silently.
+  rewrited_query      → Show the 20-minute countdown I started silently.
+  new_rewrited_query  → Show me the 20-minute countdown I started silently.
+
+[Row   29]
+  query     → Show the timer I just set.
+  new_query → Show me the timer I just set.
+  rewrited_query      → Show the 30-minute timer I just set.
+  new_rewrited_query  → Show me the 30-minute timer I just set.
+
+[Row   30]
+  query     → Open my call log and highlight that entry
+  new_query → Could you open my call log and highlight that entry?
+  rewrited_query      → Open my call log and highlight the entry for 555 000 1111
+  new_rewrited_query  → Could you open my call log and highlight the entry for 555-000-1111?
+
+[Row   31]
+  query     → Display the last call I placed
+  new_query → Show me the last call I made.
+  rewrited_query      → Display the last call I placed to +358 9 123 4567
+  new_rewrited_query  → Show me the last call I made to +358 9 123 4567.
+
+[Row   32]
+  query     → Show me the call history for that number
+  new_query → Could you show me the call history for the Paris office number?
+  rewrited_query      → Show me the call history for +33 (1) 44 20 77 00
+  new_rewrited_query  → Could you show me the call history for +33 (1) 44 20 77 00?
+
+[Row   33]
+  query     → Show the call I just made
+  new_query → Show me the call I just made.
+  rewrited_query      → Show the call I just made to +49-221-1234567
+  new_rewrited_query  → Show me the call I just made to +49-221-1234567.
+
+[Row   34]
+  query     → What did my log record for that call
+  new_query → What does my call log say about that call?
+  rewrited_query      → What did my log record for the call to 448-555-0199
+  new_rewrited_query  → What does my call log say about the call to 448-555-0199?
+
+[Row   35]
+  query     → View her contact info
+  new_query → Could you show Kate’s contact information?
+  rewrited_query      → View content://contacts/people/kate_l contact info
+  new_rewrited_query  → Show contact info for content://contacts/people/kate_l
+
+[Row   36]
+  query     → View that contact
+  new_query → Show me that contact’s details.
+  rewrited_query      → View content://org.addressbook/entries/222
+  new_rewrited_query  → View the contact at content://org.addressbook/entries/222
+
+[Row   37]
+  query     → Show his info
+  new_query → Show Michael Scott’s contact info.
+  rewrited_query      → Show content://contacts/people/michael_scott info
+  new_rewrited_query  → Show contact info for content://contacts/people/michael_scott
+
+[Row   38]
+  query     → Show me her updated contact details
+  new_query → Please show me Mary Bell's updated contact details.
+  rewrited_query      → Show me content://contacts/people/mary_bell updated contact details
+  new_rewrited_query  → Show me the updated contact details at content://contacts/people/mary_bell.
+
+[Row   39]
+  query     → View her contact entry
+  new_query → Show Oprah Winfrey's contact entry
+  rewrited_query      → View contact entry for content://contacts/people/oprah_winfrey
+  new_rewrited_query  → Show the contact entry for content://contacts/people/oprah_winfrey
+
+[Row   40]
+  query     → Display the details of that board meeting.
+  new_query → Show me the details of that board meeting.
+  rewrited_query      → Display the details of the board meeting content://calendar/event/3
+  new_rewrited_query  → Show me the details of the board meeting at content://calendar/event/3.
+
+[Row   41]
+  query     → Open that Supplier Negotiation event.
+  new_query → Could you please open the Supplier Negotiation event?
+  rewrited_query      → Open the event content://calendar/event/9.
+  new_rewrited_query  → Open the 'Supplier Negotiation' calendar event.
+
+[Row   42]
+  query     → Please display that dinner event.
+  new_query → Could you show me the details of that dinner event?
+  rewrited_query      → Please display the Thanksgiving Dinner event content://calendar/event/8
+  new_rewrited_query  → Please display the "Thanksgiving Dinner" event (content://calendar/event/8).
+
+[Row   43]
+  query     → I'd like to see the details of that event.
+  new_query → Could you show me the details of that event?
+  rewrited_query      → I'd like to see the details of the event content://calendar/event/1007
+  new_rewrited_query  → Could you show me the details of the event at content://calendar/event/1007?
+
+[Row   44]
+  query     → Open that calendar event.
+  new_query → Could you open the 'Board Meeting' calendar event?
+  rewrited_query      → Open the calendar event content://calendar/event/3
+  new_rewrited_query  → Please open the 'Board Meeting' calendar event (content://calendar/event/3).
+
+[Row   45]
+  query     → What playlist is playing on the default music player?
+  new_query → Which playlist is currently playing on the default music player?
+  rewrited_query      → View playlist 'Default Player'
+  new_rewrited_query  → Show the Default Player playlist
+
+[Row   46]
+  query     → What songs are in my 'Beatles Best Of' playlist?
+  new_query → What songs are on my 'Beatles Best Of' playlist?
+  rewrited_query      → View playlist 'Beatles Best Of'
+  new_rewrited_query  → Show me my 'Beatles Best Of' playlist.
+
+[Row   47]
+  query     → What songs are in that playlist?
+  new_query → What songs are on this playlist?
+  rewrited_query      → View playlist 'Hotel California'
+  new_rewrited_query  → Show me the 'Hotel California' playlist.
+
+[Row   48]
+  query     → Show me my 'Chill Vibes' playlist
+  new_query → Show me my Chill Vibes playlist.
+  rewrited_query      → View playlist 'Chill Vibes'
+  new_rewrited_query  → Open my Chill Vibes playlist.
+
+[Row   49]
+  query     → Show me my playlist containing this song.
+  new_query → Show me my playlists that include this song.
+  rewrited_query      → View playlist 'Queen'
+  new_rewrited_query  → Open the 'Queen' playlist.
+
+[Row   50]
+  query     → Display apps opened just now.
+  new_query → Show me the apps I just opened.
+  rewrited_query      → View recent apps
+  new_rewrited_query  → Show recently opened apps.
+
+[Row   51]
+  query     → List the apps I used recently.
+  new_query → Show me the apps I’ve used recently.
+  rewrited_query      → View recent apps
+  new_rewrited_query  → View my recently used apps.
+
+[Row   52]
+  query     → Which apps have I opened recently?
+  new_query → Which apps have I used recently?
+  rewrited_query      → View recent apps
+  new_rewrited_query  → Show me my recent apps
+
+[Row   53]
+  query     → Show me my recently used apps.
+  new_query → Show me the apps I’ve used recently.
+  rewrited_query      → View recent apps
+  new_rewrited_query  → View the apps I’ve used recently.
+
+[Row   54]
+  query     → Display my recent apps list.
+  new_query → Show me my recent apps.
+  rewrited_query      → View recent apps
+  new_rewrited_query  → View my recent apps.
+
+[Row   55]
+  query     → Could you display my sent emails?
+  new_query → Could you show me the emails I’ve sent?
+  rewrited_query      → Display my sent emails
+  new_rewrited_query  → Show me my sent emails.
+
+[Row   56]
+  query     → Open my sent mail folder.
+  new_query → Open my Sent Mail folder.
+  rewrited_query      → Open sent emails
+  new_rewrited_query  → Open Sent Mail folder.
+
+[Row   57]
+  query     → Show me the emails I've recently sent.
+  new_query → Show me my recently sent emails
+  rewrited_query      → View sent emails
+  new_rewrited_query  → View my sent emails
+
+[Row   58]
+  query     → Show that email I sent to newsletter@info.com with the attached weekly update.
+  new_query → Show me the email I sent to newsletter@info.com with the weekly update attached.
+  rewrited_query      → Show the email sent to newsletter@info.com with the attached weekly update.
+  new_rewrited_query  → Could you show me the email I sent to newsletter@info.com with the weekly update attached?
+
+[Row   59]
+  query     → List the emails I've sent recently
+  new_query → Could you show me the emails I've sent recently?
+  rewrited_query      → List recently sent emails
+  new_rewrited_query  → List my most recently sent emails.
+
+[Row   60]
+  query     → Show the message delivered to the on-call doctor and any other sent texts.
+  new_query → Could you please show me the message that was delivered to the on-call doctor, as well as any other text messages that were sent?
+  rewrited_query      → Show the message delivered to the on-call doctor at +1-617-555-0199 and any other sent texts.
+  new_rewrited_query  → Could you please show me the message sent to the on-call doctor at +1-617-555-0199 and any other text messages sent?
+
+[Row   61]
+  query     → View the project deadline update I texted my colleague plus my other sent messages.
+  new_query → Show me the project deadline update I sent to my colleague, along with all my other sent messages.
+  rewrited_query      → View the project deadline update I texted my colleague at +1 (800) 555-0000 plus my other sent messages.
+  new_rewrited_query  → Show me the project deadline update I sent to my colleague at +1 (800) 555-0000, along with all my other sent messages.
+
+[Row   62]
+  query     → Can you show me that alert I just sent?
+  new_query → Can you show me the alert I just sent?
+  rewrited_query      → Can you show me the alert I sent to +44 161 123 4567: 'Server room temperature is above threshold!'?
+  new_rewrited_query  → Could you show me the alert I sent to +44 161 123 4567 that says ‘Server room temperature is above threshold!’?
+
+[Row   63]
+  query     → What surf invitation did I send and what other messages have I sent?
+  new_query → Could you remind me which surf invitation I sent, and what other messages I’ve sent?
+  rewrited_query      → What surf invitation did I send to +1-808-555-0167 and what other messages have I sent?
+  new_rewrited_query  → Could you remind me which surf invitation I sent to +1-808-555-0167, and what other messages I’ve sent?
+
+[Row   64]
+  query     → Show those sent messages.
+  new_query → Show me the reminder I sent to John.
+  rewrited_query      → Show the messages I just sent to John at +15551234567.
+  new_rewrited_query  → Show me the reminder I just sent to John at +15551234567.
+
+[Row   65]
+  query     → Display my recent web activity.
+  new_query → Show me my recent web browsing activity.
+  rewrited_query      → View web browsing history
+  new_rewrited_query  → View my web browsing history
+
+[Row   66]
+  query     → What sites have I looked at lately?
+  new_query → What websites have I visited recently?
+  rewrited_query      → View web browsing history
+  new_rewrited_query  → Show my recent browsing history
+
+[Row   67]
+  query     → Display my browsing history for that code example.
+  new_query → Could you show me my browsing history for that code example?
+  rewrited_query      → Display my browsing history for the JavaScript Fetch API usage example.
+  new_rewrited_query  → Could you show me my browsing history for the JavaScript Fetch API usage example?
+
+[Row   68]
+  query     → Give me a list of my recent web history.
+  new_query → Show me my recent web browsing history.
+  rewrited_query      → View web browsing history
+  new_rewrited_query  → Show my web browsing history.
+
+[Row   69]
+  query     → Display my recent web history
+  new_query → Could you show me my recent web browsing history?
+  rewrited_query      → View web browsing history
+  new_rewrited_query  → Show my recent browsing history.
+
+[Row   70]
+  query     → Retrieve that mailing address.
+  new_query → Could you retrieve that mailing address for me?
+  rewrited_query      → Retrieve content://contacts/postal/12
+  new_rewrited_query  → Retrieve the mailing address from content://contacts/postal/12
+
+[Row   71]
+  query     → Fetch that number.
+  new_query → Could you fetch that phone number?
+  rewrited_query      → Fetch content://contacts/phone/22
+  new_rewrited_query  → Fetch the phone number from content://contacts/phone/22
+
+[Row   72]
+  query     → Fetch that contact entry.
+  new_query → Could you fetch that contact entry for me?
+  rewrited_query      → Fetch content://contacts/lookup/9
+  new_rewrited_query  → Please retrieve content://contacts/lookup/9
+
+[Row   73]
+  query     → Get that card's info.
+  new_query → Can you get the details for that contact card?
+  rewrited_query      → Get content://contacts/lookup/8
+  new_rewrited_query  → Fetch content://contacts/lookup/8
+
+[Row   74]
+  query     → Get that email address.
+  new_query → Could you please retrieve that email address?
+  rewrited_query      → Get content://contacts/email/17
+  new_rewrited_query  → Retrieve content://contacts/emails/17
+
+[Row   75]
+  query     → Play that on Apple Music
+  new_query → Can you play the Latin Beats playlist on Apple Music?
+  rewrited_query      → Play Despacito on Apple Music
+  new_rewrited_query  → Play 'Despacito' on Apple Music.
+
+[Row   76]
+  query     → Play the second song
+  new_query → Please play the second song.
+  rewrited_query      → Play Sweet Home Chicago
+  new_rewrited_query  → Please play 'Sweet Home Chicago'.
+
+[Row   77]
+  query     → Play the middle one
+  new_query → Play the second track.
+  rewrited_query      → Play My Heart Will Go On
+  new_rewrited_query  → Play 'My Heart Will Go On'.
+
+[Row   78]
+  query     → Play that track on Spotify.
+  new_query → Play that track on Spotify.
+  rewrited_query      → Play Fly Me to the Moon on Spotify
+  new_rewrited_query  → Play 'Fly Me to the Moon' on Spotify.
+
+[Row   79]
+  query     → Play the last one
+  new_query → Play the last song on the '90s Rock Anthems' playlist.
+  rewrited_query      → Play Red Hot Chili Peppers – Under the Bridge
+  new_rewrited_query  → Play 'Under the Bridge' by Red Hot Chili Peppers.
+
+[Row   80]
+  query     → Play the muted game trailer.
+  new_query → Please play the muted game trailer.
+  rewrited_query      → Play the muted game trailer content://games/trailer.mp4.
+  new_rewrited_query  → Please play the muted game trailer (content://games/trailer.mp4).
+
+[Row   81]
+  query     → Play the muted news report
+  new_query → Unmute and play the news report video.
+  rewrited_query      → Play content://news/report.mp4
+  new_rewrited_query  → Unmute and play content://news/report.mp4
+
+[Row   82]
+  query     → Play that loaded family trip video
+  new_query → Can you play the family trip video we just loaded?
+  rewrited_query      → Play content://home_videos/family_trip.mp4
+  new_rewrited_query  → Play the 'family_trip.mp4' video
+
+[Row   83]
+  query     → Play that edited clip
+  new_query → Please play the edited clip.
+  rewrited_query      → Play content://media/edited_video_004.mp4
+  new_rewrited_query  → Play the edited clip: content://media/edited_video_004.mp4
+
+[Row   84]
+  query     → Play the muted Jazz Night performance
+  new_query → Please play the muted Jazz Night performance.
+  rewrited_query      → Play content://media/edited_video_003.mp4
+  new_rewrited_query  → Please play content://media/edited_video_003.mp4.
+
+[Row   85]
+  query     → Find the location of that domain's headquarters
+  new_query → Where is that domain’s headquarters located?
+  rewrited_query      → Find the location of authorhub.net's headquarters
+  new_rewrited_query  → Where is authorhub.net headquartered?
+
+[Row   86]
+  query     → Pinpoint her on Google Maps for me.
+  new_query → Could you pinpoint Mary Bell's location on Google Maps for me?
+  rewrited_query      → Pinpoint Mary Bell on Google Maps for me.
+  new_rewrited_query  → Could you show me Mary Bell's location on Google Maps?
+
+[Row   87]
+  query     → Where is that lounge located?
+  new_query → Could you tell me where the Executive Lounge is located?
+  rewrited_query      → Where is the Executive Lounge located?
+  new_rewrited_query  → Where is the Executive Lounge located?
+
+[Row   88]
+  query     → What’s the exact address of that hall?
+  new_query → Could you tell me the exact address of Main Hall?
+  rewrited_query      → What’s the exact address of Main Hall?
+  new_rewrited_query  → Could you give me the full address of Main Hall?
+
+[Row   89]
+  query     → Display that address on maps
+  new_query → Show that address on a map.
+  rewrited_query      → Display 456 Maple Street on maps
+  new_rewrited_query  → Show 456 Maple Street on a map.
+
+
+Saved TSV with new columns → it3_complex_1_tc_filtered_gen.tsv

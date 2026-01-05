@@ -1,0 +1,3492 @@
+
+## Performance for it2_nonNR_tc.tsv, phi-4_history:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi-4_history:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.50
+All        Accuracy : 0.50
+Macro      Accuracy : 0.65
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.58
+All        Accuracy : 0.58
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.86
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.83
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.88
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.79
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.50
+All        Accuracy : 0.50
+Macro      Accuracy : 0.67
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.50
+All        Accuracy : 0.50
+Macro      Accuracy : 0.67
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.83
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for test.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.00
+All        Accuracy : 0.00
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.44
+Macro      Accuracy : 0.63
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for test.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 1.00
+All        Accuracy : 1.00
+Macro      Accuracy : 1.00
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, llama-history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn3.tsv, llama-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for turn4.tsv, llama-history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn5.tsv, llama-history:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.48
+Macro      Accuracy : 0.62
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.51
+All        Accuracy : 0.51
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.73
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.70
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.69
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.61
+All        Accuracy : 0.61
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.66
+All        Accuracy : 0.66
+Macro      Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.69
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.61
+All        Accuracy : 0.61
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.52
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.31
+----------------------------------------
+Plan       Accuracy : 0.52
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.31
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.52
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.31
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.40
+----------------------------------------
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.22
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.22
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.78
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.15
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.37
+----------------------------------------
+Plan       Accuracy : 0.75
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.19
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.29
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.35
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.28
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.70
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.35
+All        Accuracy : 0.29
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.42
+All        Accuracy : 0.35
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.36
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.61
+Arguments  Accuracy : 0.38
+All        Accuracy : 0.30
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.58
+Arguments  Accuracy : 0.35
+All        Accuracy : 0.30
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.62
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.30
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.62
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.32
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.27
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.27
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.32
+Macro      Accuracy : 0.45
+----------------------------------------
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.27
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.80
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.32
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.59
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.26
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.27
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.28
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.76
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.28
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.75
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.36
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.29
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.75
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.31
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.30
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.37
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.46
+All        Accuracy : 0.38
+Macro      Accuracy : 0.51
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.31
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.31
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.40
+All        Accuracy : 0.33
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.31
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.70
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.21
+Macro      Accuracy : 0.38
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.53
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.32
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.35
+----------------------------------------
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.37
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.31
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.70
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.21
+Macro      Accuracy : 0.38
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.53
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.32
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.35
+----------------------------------------
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.37
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.29
+All        Accuracy : 0.26
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.28
+All        Accuracy : 0.27
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.76
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.32
+Macro      Accuracy : 0.47
+----------------------------------------
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.28
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.22
+Macro      Accuracy : 0.37
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.59
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.22
+Macro      Accuracy : 0.35
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.18
+All        Accuracy : 0.17
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.22
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.84
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.18
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.15
+All        Accuracy : 0.15
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.53
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.21
+Macro      Accuracy : 0.32
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.18
+All        Accuracy : 0.17
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.82
+Arguments  Accuracy : 0.17
+All        Accuracy : 0.16
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.60
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.22
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.88
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.21
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.21
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.21
+All        Accuracy : 0.20
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.60
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.36
+----------------------------------------
+Plan       Accuracy : 0.62
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.22
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.27
+All        Accuracy : 0.27
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.20
+All        Accuracy : 0.20
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.70
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.33
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.84
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.21
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.30
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.27
+All        Accuracy : 0.25
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.85
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.21
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, llama-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.29
+Macro      Accuracy : 0.42
+----------------------------------------
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.30
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.85
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.22
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.22
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.27
+All        Accuracy : 0.27
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.29
+All        Accuracy : 0.29
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.28
+All        Accuracy : 0.27
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.23
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.45
+----------------------------------------
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.47
+Macro      Accuracy : 0.62
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.88
+Arguments  Accuracy : 0.43
+All        Accuracy : 0.42
+Macro      Accuracy : 0.58
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.47
+All        Accuracy : 0.47
+Macro      Accuracy : 0.62
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.43
+All        Accuracy : 0.43
+Macro      Accuracy : 0.59
+----------------------------------------
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.45
+All        Accuracy : 0.45
+Macro      Accuracy : 0.60
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.50
+All        Accuracy : 0.49
+Macro      Accuracy : 0.63
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.51
+All        Accuracy : 0.49
+Macro      Accuracy : 0.63
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.50
+All        Accuracy : 0.50
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.53
+All        Accuracy : 0.52
+Macro      Accuracy : 0.66
+----------------------------------------
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.51
+All        Accuracy : 0.50
+Macro      Accuracy : 0.64
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.45
+All        Accuracy : 0.44
+Macro      Accuracy : 0.61
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.50
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.51
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.46
+All        Accuracy : 0.45
+Macro      Accuracy : 0.61
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.54
+All        Accuracy : 0.54
+Macro      Accuracy : 0.66
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.49
+All        Accuracy : 0.49
+Macro      Accuracy : 0.62
+----------------------------------------
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.49
+All        Accuracy : 0.48
+Macro      Accuracy : 0.63
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.53
+All        Accuracy : 0.53
+Macro      Accuracy : 0.67
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.60
+All        Accuracy : 0.59
+Macro      Accuracy : 0.71
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.62
+All        Accuracy : 0.62
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.51
+Macro      Accuracy : 0.66
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.60
+All        Accuracy : 0.59
+Macro      Accuracy : 0.70
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.58
+All        Accuracy : 0.57
+Macro      Accuracy : 0.70
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.58
+All        Accuracy : 0.57
+Macro      Accuracy : 0.69
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.27
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.80
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.72
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.32
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.59
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.26
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.27
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.28
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.76
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.28
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.75
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.36
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.28
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.75
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.31
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.73
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.44
+----------------------------------------
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.30
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.30
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.37
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.46
+All        Accuracy : 0.38
+Macro      Accuracy : 0.51
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.65
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.31
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, phi4-base:latest
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.31
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.40
+All        Accuracy : 0.33
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.59
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.33
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.30
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.19
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.70
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.30
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.24
+Macro      Accuracy : 0.39
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.22
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.15
+Macro      Accuracy : 0.36
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.85
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.81
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.21
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.81
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for turn4.tsv, llama-base:latest
+Plan       Accuracy : 0.59
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.37
+----------------------------------------
+
+## Performance for turn5.tsv, llama-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.40
+----------------------------------------
+Plan       Accuracy : 0.69
+Arguments  Accuracy : 0.25
+All        Accuracy : 0.25
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.67
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.35
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.44
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.30
+----------------------------------------
+
+## Performance for turn4.tsv, llama-base:latest
+Plan       Accuracy : 0.48
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.31
+----------------------------------------
+
+## Performance for turn5.tsv, llama-base:latest
+Plan       Accuracy : 0.44
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.27
+----------------------------------------
+Plan       Accuracy : 0.51
+Arguments  Accuracy : 0.20
+All        Accuracy : 0.20
+Macro      Accuracy : 0.31
+----------------------------------------
+
+## Performance for turn2.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.15
+All        Accuracy : 0.15
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for turn3.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn4.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for turn5.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn2.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.15
+All        Accuracy : 0.15
+Macro      Accuracy : 0.41
+----------------------------------------
+
+## Performance for turn3.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn4.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for turn5.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.43
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn2.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.11
+All        Accuracy : 0.11
+Macro      Accuracy : 0.37
+----------------------------------------
+
+## Performance for turn3.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.85
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for turn4.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for turn5.tsv, qwen2.5-base:latest
+Plan       Accuracy : 0.81
+Arguments  Accuracy : 0.19
+All        Accuracy : 0.19
+Macro      Accuracy : 0.40
+----------------------------------------
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.18
+All        Accuracy : 0.18
+Macro      Accuracy : 0.40
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.41
+All        Accuracy : 0.41
+Macro      Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-base:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.33
+Macro      Accuracy : 0.56
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.33
+All        Accuracy : 0.33
+Macro      Accuracy : 0.54
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.40
+All        Accuracy : 0.40
+Macro      Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.37
+Macro      Accuracy : 0.57
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.26
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-base:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.41
+All        Accuracy : 0.37
+Macro      Accuracy : 0.56
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.46
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.31
+Macro      Accuracy : 0.52
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-baseline:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-baseline:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.48
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-baseline:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.70
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-baseline:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.44
+Macro      Accuracy : 0.62
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.53
+All        Accuracy : 0.53
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.78
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.69
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.48
+Macro      Accuracy : 0.64
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.41
+All        Accuracy : 0.41
+Macro      Accuracy : 0.58
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.44
+Macro      Accuracy : 0.60
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.49
+All        Accuracy : 0.49
+Macro      Accuracy : 0.64
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.78
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.68
+Macro      Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.69
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.78
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.66
+All        Accuracy : 0.66
+Macro      Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.69
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.62
+All        Accuracy : 0.62
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.70
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.69
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.69
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn2.tsv, llama-history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn3.tsv, llama-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for turn2.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, llama-history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn3.tsv, phi-4_history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.72
+----------------------------------------
+
+## Performance for turn5.tsv, llama-history:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.48
+Macro      Accuracy : 0.62
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.51
+All        Accuracy : 0.51
+Macro      Accuracy : 0.65
+----------------------------------------
+
+## Performance for turn4.tsv, phi-4_history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.52
+All        Accuracy : 0.52
+Macro      Accuracy : 0.68
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, phi-4_history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.56
+All        Accuracy : 0.56
+Macro      Accuracy : 0.68
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.61
+All        Accuracy : 0.61
+Macro      Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn2.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.73
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn4.tsv, phi4rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.70
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn5.tsv, phi4rewrite:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.68
+Macro      Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-history:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.69
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-history:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.68
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-history:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.61
+Macro      Accuracy : 0.72
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.67
+Macro      Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.80
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.80
+All        Accuracy : 0.79
+Macro      Accuracy : 0.85
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.80
+All        Accuracy : 0.79
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.81
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.75
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-base:latest
+Plan       Accuracy : 0.81
+Arguments  Accuracy : 0.22
+All        Accuracy : 0.22
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-base:latest
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.28
+All        Accuracy : 0.28
+Macro      Accuracy : 0.47
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-base:latest
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.23
+Macro      Accuracy : 0.45
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-base:latest
+Plan       Accuracy : 0.83
+Arguments  Accuracy : 0.20
+All        Accuracy : 0.20
+Macro      Accuracy : 0.41
+----------------------------------------
+Plan       Accuracy : 0.84
+Arguments  Accuracy : 0.24
+All        Accuracy : 0.23
+Macro      Accuracy : 0.44
+----------------------------------------
+
+## Performance for turn2.tsv, qwen25-base:latest
+Plan       Accuracy : 0.88
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.29
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for turn3.tsv, qwen25-base:latest
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.32
+Macro      Accuracy : 0.53
+----------------------------------------
+
+## Performance for turn4.tsv, qwen25-base:latest
+Plan       Accuracy : 0.85
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.29
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for turn5.tsv, qwen25-base:latest
+Plan       Accuracy : 0.82
+Arguments  Accuracy : 0.31
+All        Accuracy : 0.28
+Macro      Accuracy : 0.47
+----------------------------------------
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.30
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-history:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.73
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-history:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.70
+All        Accuracy : 0.69
+Macro      Accuracy : 0.79
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.73
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+Macro      Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+Macro      Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+Macro      Accuracy : 0.88
+----------------------------------------
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+Macro      Accuracy : 0.88
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.37
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.79
+Arguments  Accuracy : 0.46
+All        Accuracy : 0.40
+Macro      Accuracy : 0.55
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.51
+All        Accuracy : 0.45
+Macro      Accuracy : 0.57
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-rewrite:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.77
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.34
+Macro      Accuracy : 0.50
+----------------------------------------
+Plan       Accuracy : 0.76
+Arguments  Accuracy : 0.44
+All        Accuracy : 0.39
+Macro      Accuracy : 0.53
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn2.tsv, phi4-base:latest
+Plan       Accuracy : 0.64
+Arguments  Accuracy : 0.45
+All        Accuracy : 0.36
+Macro      Accuracy : 0.48
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-rewrite:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.66
+All        Accuracy : 0.65
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn3.tsv, phi4-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.47
+All        Accuracy : 0.37
+Macro      Accuracy : 0.50
+----------------------------------------
+
+## Performance for turn4.tsv, phi4-base:latest
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.61
+All        Accuracy : 0.46
+Macro      Accuracy : 0.60
+----------------------------------------
+
+## Performance for turn5.tsv, phi4-base:latest
+Plan       Accuracy : 0.63
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.31
+Macro      Accuracy : 0.45
+----------------------------------------
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.48
+All        Accuracy : 0.38
+Macro      Accuracy : 0.51
+----------------------------------------
+
+## Performance for turn2.tsv, llama-history:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.73
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn3.tsv, llama-history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+Macro      Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn4.tsv, llama-history:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.73
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn5.tsv, llama-history:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+Macro      Accuracy : 0.80
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.90
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn3.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.79
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn4.tsv, llama-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+Macro      Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+Macro      Accuracy : 0.75
+----------------------------------------
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.74
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn5.tsv, llama-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+Macro      Accuracy : 0.84
+----------------------------------------
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.80
+All        Accuracy : 0.80
+Macro      Accuracy : 0.86
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.81
+Arguments  Accuracy : 0.55
+All        Accuracy : 0.50
+Macro      Accuracy : 0.62
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.83
+Arguments  Accuracy : 0.38
+All        Accuracy : 0.38
+Macro      Accuracy : 0.53
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.54
+All        Accuracy : 0.52
+Macro      Accuracy : 0.66
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.80
+Arguments  Accuracy : 0.61
+All        Accuracy : 0.56
+Macro      Accuracy : 0.66
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.30
+All        Accuracy : 0.29
+Macro      Accuracy : 0.42
+----------------------------------------
+
+## Performance for turn2.tsv, llama-base:latest
+Plan       Accuracy : 0.71
+Arguments  Accuracy : 0.34
+All        Accuracy : 0.33
+Macro      Accuracy : 0.46
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.68
+Arguments  Accuracy : 0.32
+All        Accuracy : 0.30
+Macro      Accuracy : 0.43
+----------------------------------------
+
+## Performance for turn3.tsv, llama-base:latest
+Plan       Accuracy : 0.77
+Arguments  Accuracy : 0.36
+All        Accuracy : 0.34
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for turn4.tsv, llama-base:latest
+Plan       Accuracy : 0.80
+Arguments  Accuracy : 0.40
+All        Accuracy : 0.38
+Macro      Accuracy : 0.53
+----------------------------------------
+
+## Performance for turn4.tsv, llama-base:latest
+Plan       Accuracy : 0.61
+Arguments  Accuracy : 0.23
+All        Accuracy : 0.20
+Macro      Accuracy : 0.35
+----------------------------------------
+
+## Performance for turn5.tsv, llama-base:latest
+Plan       Accuracy : 0.49
+Arguments  Accuracy : 0.18
+All        Accuracy : 0.17
+Macro      Accuracy : 0.28
+----------------------------------------
+Plan       Accuracy : 0.62
+Arguments  Accuracy : 0.26
+All        Accuracy : 0.25
+Macro      Accuracy : 0.38
+----------------------------------------
+
+## Performance for turn5.tsv, llama-base:latest
+Plan       Accuracy : 0.66
+Arguments  Accuracy : 0.39
+All        Accuracy : 0.38
+Macro      Accuracy : 0.48
+----------------------------------------
+Plan       Accuracy : 0.74
+Arguments  Accuracy : 0.37
+All        Accuracy : 0.36
+Macro      Accuracy : 0.49
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-history:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-history:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+Macro      Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-history:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.68
+Macro      Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-history:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.65
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.71
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+Macro      Accuracy : 0.88
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.75
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 1.00
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+Macro      Accuracy : 0.88
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+Macro      Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+Macro      Accuracy : 0.87
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.79
+Macro      Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.83
+Macro      Accuracy : 0.88
+----------------------------------------
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+Macro      Accuracy : 0.88
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-rewrite:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.66
+Macro      Accuracy : 0.76
+----------------------------------------
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.74
+Macro      Accuracy : 0.82
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-base:latest
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.70
+----------------------------------------
+
+## Performance for turn2.tsv, qwen3-base:latest
+Plan       Accuracy : 0.84
+Arguments  Accuracy : 0.49
+All        Accuracy : 0.49
+Macro      Accuracy : 0.61
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-base:latest
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+Macro      Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn3.tsv, qwen3-base:latest
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.64
+All        Accuracy : 0.63
+Macro      Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-base:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.70
+Macro      Accuracy : 0.79
+----------------------------------------
+
+## Performance for turn4.tsv, qwen3-base:latest
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.64
+All        Accuracy : 0.63
+Macro      Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-base:latest
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.62
+Macro      Accuracy : 0.74
+----------------------------------------
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.64
+Macro      Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, qwen3-base:latest
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+Macro      Accuracy : 0.71
+----------------------------------------
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.58
+Macro      Accuracy : 0.70
+----------------------------------------

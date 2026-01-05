@@ -1,0 +1,84 @@
+{"next_turn_query": "Merge the files you previewed into a PDF named \"PreviewBundle.pdf.\"", "rewrited_query": "Combine the files you selected for preview into a single PDF named \"PreviewBundle.pdf.\""}
+{"next_turn_query": "Please create a new image file from the selected images and name it 'BatchUpload.jpg'.", "rewrited_query": "Please create a new image file from the selected images and name it 'BatchUpload.jpg'."}
+{"next_turn_query": "Save that report as a new PDF document named AnnualReportCopy.pdf.", "rewrited_query": "Save content://docs/annual_report.pdf as a new PDF document named AnnualReportCopy.pdf."}
+{"next_turn_query": "Please combine those clips into a new audio file named CombinedClips.mp3.", "rewrited_query": "Please combine content://videos/travel_clip.mp4 and content://music/theme_song.mp3 into a new audio file named CombinedClips.mp3."}
+{"next_turn_query": "Please create a new ZIP archive named WebAssets.zip containing these web assets.", "rewrited_query": "Please create a ZIP file named WebAssets.zip that includes the HTML, CSS, and JavaScript files we just grabbed."}
+{"next_turn_query": "Please edit the PDF to add payment terms at the end.", "rewrited_query": "Please edit content://documents/Invoice_March2024.pdf to add payment terms at the end."}
+{"next_turn_query": "Could you update the settings.xml file to include default configurations for the database and API endpoints?", "rewrited_query": "Please update content://documents/settings.xml by adding default configurations for the database and API endpoints."}
+{"next_turn_query": "Could you crop the intro_video.mp4 video to a 16:9 aspect ratio?", "rewrited_query": "Could you crop the video at content://videos/intro_video.mp4 to a 16:9 aspect ratio?"}
+{"next_turn_query": "Could you add a title slide to DraftDeck.pptx, please?", "rewrited_query": "Could you add a title slide to content://documents/DraftDeck.pptx, please?"}
+{"next_turn_query": "Could you edit the deck to include a title slide?", "rewrited_query": "Could you edit the file at content://documents/DraftDeck.pptx to include a title slide?"}
+{"next_turn_query": "Can you show me some other ringtone options besides this one?", "rewrited_query": "Can you show me other ringtone options besides uptempo_loop.flac?"}
+{"next_turn_query": "Could I choose a different ringtone instead of fall_asleep.m4r?", "rewrited_query": "Could I choose a different ringtone instead of the file at content://storage/emulated/0/Download/fall_asleep.m4r?"}
+{"next_turn_query": "Can I choose a different tune instead of beats.flac?", "rewrited_query": "Can I choose a different tune instead of the beats.flac file located at content://sdcard/Music/beats.flac?"}
+{"next_turn_query": "What other audio items are available besides item 250?", "rewrited_query": "Show me some alternative audio items to item 250."}
+{"next_turn_query": "Can you show me some other ringtone options?", "rewrited_query": "Can you show me other ringtone options besides content://media/external/audio/media/45?"}
+{"next_turn_query": "Could you add an event there titled 'Acropolis Visit' with the description 'Tour the ancient site' next Saturday from 10:00 AM to 12:00 PM?", "rewrited_query": "Add an event at the Acropolis in Athens, Greece (105 58) titled 'Acropolis Visit' with the description 'Tour the ancient site' next Saturday from 10:00 AM to 12:00 PM."}
+{"next_turn_query": "Could you please plan a five-hour hike at the Great Wall of China (Huairou District, 40.4319° N, 116.5704° E) on May 1st, starting at 8:00 AM? Title it 'Great Wall Hike' and describe it as 'A hiking session along the Great Wall.'", "rewrited_query": "Plan a five-hour hike along the Great Wall of China at 40.4319° N, 116.5704° E (Huairou District) on May 1st, beginning at 8:00 AM. Title: 'Great Wall Hike'. Description: 'A hiking session along the Great Wall.'"}
+{"next_turn_query": "Could you plan an event titled “Burj Khalifa Visit” for this Saturday from 5:00 PM to 7:00 PM, with the description “Sunset observation deck” at the Burj Khalifa?", "rewrited_query": "Plan an event titled “Burj Khalifa Visit” at 1 Sheikh Mohammed bin Rashid Blvd, Dubai, UAE, this Saturday from 5:00 PM to 7:00 PM, with the description “Sunset observation deck.”"}
+{"next_turn_query": "Schedule a Colosseum tour for tomorrow at 10 AM, lasting two hours, with the description “Tour the ancient amphitheater.”", "rewrited_query": "Schedule a two-hour Colosseum tour at Piazza del Colosseo, 1, 00184 Roma RM, Italy, tomorrow at 10 AM with the description “Tour the ancient amphitheater.”"}
+{"next_turn_query": "Please plan a trip to the Smithsonian National Zoo next Saturday from 10:00 AM to 1:00 PM, titled \"Zoo Visit,\" with the description \"Family outing to the Smithsonian National Zoo.\"", "rewrited_query": "Plan a trip to the Smithsonian National Zoo (3001 Connecticut Ave NW, Washington, DC 20008) next Saturday from 10:00 AM to 1:00 PM, titled \"Zoo Visit,\" with the description \"Family outing to the Smithsonian National Zoo.\""}
+{"next_turn_query": "Show my current alarms.", "rewrited_query": "Please show the alarms currently set on my device."}
+{"next_turn_query": "What alarms do I have set on my device?", "rewrited_query": "Show me all the alarms I currently have set on my device."}
+{"next_turn_query": "Could you show me all my scheduled alarms so I can confirm the one set for 8:00 AM?", "rewrited_query": "Please display my scheduled alarms and confirm the one set for 8:00 AM (alarm_id: alarm_no3)."}
+{"next_turn_query": "Could you list all my alarms?", "rewrited_query": "Could you list all my alarms, including the one set for 12:00 PM?"}
+{"next_turn_query": "Could you show me those alarms?", "rewrited_query": "Show me the alarms set every Wednesday at 2:45 PM called 'Team meeting'."}
+{"next_turn_query": "How much time is left on that timer?", "rewrited_query": "How much time is left on the 2-hour, 45-minute timer?"}
+{"next_turn_query": "Could you show me all my currently running silent timers?", "rewrited_query": "Show me all my currently running silent timers, including the 5-second one."}
+{"next_turn_query": "Could you show me that timer?", "rewrited_query": "Could you show me the 55-minute timer?"}
+{"next_turn_query": "Can you show me the new countdown?", "rewrited_query": "Can you show me the new 10-second countdown?"}
+{"next_turn_query": "Show me the Focus Session timer.", "rewrited_query": "Show me the Focus Session timer that's set for 2 hours."}
+{"next_turn_query": "Show me my call history", "rewrited_query": "Show me the call history on this device"}
+{"next_turn_query": "Show me my recent calls", "rewrited_query": "Show me the recent calls on this device"}
+{"next_turn_query": "Could you show me my call history since I pinged the operator?", "rewrited_query": "Could you show me my call history since I called 212-555-0000?"}
+{"next_turn_query": "Could you show me my missed and outgoing calls?", "rewrited_query": "Display the missed and outgoing calls from the device’s call log."}
+{"next_turn_query": "Show me my call log so I can verify the helpline call.", "rewrited_query": "Show me my call log so I can verify the call to 777-8888."}
+{"next_turn_query": "Could you pull up the full contact card, please?", "rewrited_query": "Could you pull up the full contact card for content://contacts/people/23, please?"}
+{"next_turn_query": "Show me Lucas Wright’s contact details.", "rewrited_query": "content://contacts/people/lucas_wright/details"}
+{"next_turn_query": "Could you show me the details for that contact?", "rewrited_query": "Show me the contact details for content://com.company.contacts/contact/789"}
+{"next_turn_query": "Please show me the details for that contact.", "rewrited_query": "Please show me the contact at content://contacts/people/333."}
+{"next_turn_query": "Can you show me her updated contact information?", "rewrited_query": "Please show me the updated contact information for Maria Gonzalez (content://contacts/people/maria_g)."}
+{"next_turn_query": "Could you show me that event?", "rewrited_query": "Could you show me the event at content://calendar/event/1?"}
+{"next_turn_query": "Could you show me the booking details for the 'Photography Class'?", "rewrited_query": "Please display the 'Photography Class' event (URI: content://calendar/event/6)."}
+{"next_turn_query": "Open the details for my Dentist Check-Up appointment.", "rewrited_query": "Open the details for my “Dentist Check-Up” appointment (content://calendar/event/4)."}
+{"next_turn_query": "Could you open the details of the Physics Group study session?", "rewrited_query": "Open the details of the event at content://calendar/event/1006."}
+{"next_turn_query": "Could you show me the appointment event?", "rewrited_query": "Show me the event at content://calendar/event/2"}
+{"next_turn_query": "What songs are in the 'Hotel California' playlist?", "rewrited_query": "Show me the songs in the 'Hotel California' playlist."}
+{"next_turn_query": "Could you list the songs in the default playlist?", "rewrited_query": "Show me the default playlist."}
+{"next_turn_query": "Can you show me which songs are in this playlist?", "rewrited_query": "Show me the songs in the 'Strange Fruit' playlist."}
+{"next_turn_query": "Show me the tracks in the 'Shape of You' playlist.", "rewrited_query": "View the 'Shape of You' playlist."}
+{"next_turn_query": "What songs are in the current playlist?", "rewrited_query": "Show me the 'Hotel California' playlist."}
+{"next_turn_query": "Can you show me my recent apps?", "rewrited_query": "Show my recent apps"}
+{"next_turn_query": "Which apps have I recently used?", "rewrited_query": "Show recent apps"}
+{"next_turn_query": "Show me the apps I've used recently.", "rewrited_query": "View recently used apps"}
+{"next_turn_query": "Show my recent apps.", "rewrited_query": "Show recent apps"}
+{"next_turn_query": "Which apps have I recently opened?", "rewrited_query": "Show the apps I’ve opened recently"}
+{"next_turn_query": "Show me my sent emails", "rewrited_query": "Show sent emails"}
+{"next_turn_query": "Show me the emails I just sent", "rewrited_query": "View my sent emails"}
+{"next_turn_query": "Show me my sent emails", "rewrited_query": "Show sent emails"}
+{"next_turn_query": "Could you show me my Sent Mail folder?", "rewrited_query": "Show me my sent emails."}
+{"next_turn_query": "Show my sent messages.", "rewrited_query": "View my sent emails."}
+{"next_turn_query": "Show me the reminder I just sent to John.", "rewrited_query": "Show me the reminder I just sent to John at +1 (555) 123-4567."}
+{"next_turn_query": "Please show me my sent messages, including the one where I sent the PDF report to the CFO.", "rewrited_query": "Please show me the messages I’ve sent, especially the PDF report (https://reports.example.com/q1.pdf) that went to the CFO at +49 151 76543210."}
+{"next_turn_query": "Can you show me the messages I just sent to my colleague?", "rewrited_query": "Can you show me the messages I just sent to my colleague (ID 7890, +1 (800) 555-0000)?"}
+{"next_turn_query": "Show me the request I just sent to my neighbor.", "rewrited_query": "Show me the request I just sent to my neighbor at +44 7312 345678."}
+{"next_turn_query": "Which websites have I visited recently?", "rewrited_query": "Which websites have I visited recently in my browsing history?"}
+{"next_turn_query": "Could you show me my browsing history?", "rewrited_query": "Could you show me my web browsing history?"}
+{"next_turn_query": "Can you show me my browsing history?", "rewrited_query": "View my browsing history"}
+{"next_turn_query": "Could you show me my recent browsing history?", "rewrited_query": "Show my web browsing history"}
+{"next_turn_query": "Show me my recent web activity.", "rewrited_query": "Show my recent browsing history."}
+{"next_turn_query": "Could you play that track on Spotify?", "rewrited_query": "Please play 'Take the A Train' on Spotify."}
+{"next_turn_query": "Play that piece.", "rewrited_query": "Play 'Clair de Lune'."}
+{"next_turn_query": "Could you play 'Marry You', please?", "rewrited_query": "Play 'Marry You', please."}
+{"next_turn_query": "Please play the first piece.", "rewrited_query": "Please play Moonlight Sonata."}
+{"next_turn_query": "Could you play that track, please?", "rewrited_query": "Could you play \"My Funny Valentine,\" please?"}
+{"next_turn_query": "Play the muted game trailer.", "rewrited_query": "Play the muted game trailer (content://games/trailer.mp4)."}
+{"next_turn_query": "Play the muted news report.", "rewrited_query": "Play the video at content://news/report.mp4"}
+{"next_turn_query": "Could you play that video for me?", "rewrited_query": "Play the sample.mov video"}
+{"next_turn_query": "Please play the edited tutorial clip.", "rewrited_query": "Play the edited tutorial clip at content://media/edited_video_002.mp4."}
+{"next_turn_query": "Could you play the sample video for me?", "rewrited_query": "Play the video at content://videos/sample.mov"}
+{"next_turn_query": "Could you show me where that address is on the map?", "rewrited_query": "Could you show me where 123 Oak Lane is on the map?"}
+{"next_turn_query": "Can you locate that address for me?", "rewrited_query": "Show me where 2023 Cedar Court, Hill Valley, CA 95420 is on the map."}
+{"next_turn_query": "What’s the address of the Community Center?", "rewrited_query": "Can you tell me the address of the Community Center?"}
+{"next_turn_query": "Can you show me where that address is on the map?", "rewrited_query": "Can you show me where 123 Oak Lane is on the map?"}
+{"next_turn_query": "Where is the event located exactly?", "rewrited_query": "Where exactly is Mom’s House located?"}

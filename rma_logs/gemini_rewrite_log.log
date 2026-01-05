@@ -1,0 +1,32 @@
+root@hj153-pod-2:/workspace/hj153lee/RMA# python3 rewrite_evaluation.py 
+it2_NR_tc.tsv -> Accuracy (final_correct 기준): 28.21%
+it2_nonNR_tc.tsv -> Accuracy (final_correct 기준): 20.19%
+it3_complex_1_tc.tsv -> Accuracy (final_correct 기준): 16.68%
+it3_nonNR_tc.tsv -> Accuracy (final_correct 기준): 25.86%
+it4_complex_1_tc.tsv -> Accuracy (final_correct 기준): 16.31%
+it4_complex_2_tc.tsv -> Accuracy (final_correct 기준): 16.94%
+it4_nonNR_tc.tsv -> Accuracy (final_correct 기준): 17.34%
+it5_complex_1_tc.tsv -> Accuracy (final_correct 기준): 25.18%
+it5_complex_2_tc.tsv -> Accuracy (final_correct 기준): 25.55%
+it5_complex_3_tc.tsv -> Accuracy (final_correct 기준): 24.62%
+it5_nonNR_tc.tsv -> Accuracy (final_correct 기준): 18.26%
+
+전체 파일 평균 정확도: 21.38%
+
+모든 파일 평가 결과를 'rma_logs/rewrited_score.tsv'에 저장했습니다.
+
+it2_NR_tc.tsv -> Accuracy (final_correct 기준): 28.21%
+it2_nonNR_tc.tsv -> Accuracy (final_correct 기준): 21.45%
+it3_complex_1_tc.tsv -> Accuracy (final_correct 기준): 17.65%
+it3_nonNR_tc.tsv -> Accuracy (final_correct 기준): 21.55%
+it4_complex_1_tc.tsv -> Accuracy (final_correct 기준): 20.74%
+it4_complex_2_tc.tsv -> Accuracy (final_correct 기준): 18.49%
+it4_nonNR_tc.tsv -> Accuracy (final_correct 기준): 19.94%
+it5_complex_1_tc.tsv -> Accuracy (final_correct 기준): 26.81%
+it5_complex_2_tc.tsv -> Accuracy (final_correct 기준): 29.26%
+it5_complex_3_tc.tsv -> Accuracy (final_correct 기준): 28.06%
+it5_nonNR_tc.tsv -> Accuracy (final_correct 기준): 22.83%
+
+전체 파일 평균 정확도: 23.18%
+
+모든 파일 평가 결과를 'rma_logs/rewrited_score.tsv'에 저장했습니다.

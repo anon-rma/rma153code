@@ -1,0 +1,4 @@
+[gpt-5-mini] plan_count: 23, total_len: 701
+[gpt-5-mini] plan_count: 35, total_len: 1033
+[gpt-5-mini] plan_count: 38, total_len: 1261
+[gpt-5-mini] plan_count: 24, total_len: 904

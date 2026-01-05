@@ -1,0 +1,6 @@
+[iteration data] : 1885 -> 1885
+[iteration data] : 1885 -> 1885
+[iteration data] : 1885 -> 1885
+[s4_integration] : 3987 -> 2867
+[s4_integration] : 3987 -> 2867
+[s4_integration] : 3987 -> 2867

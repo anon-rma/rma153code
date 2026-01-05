@@ -1,0 +1,16 @@
+[s3_integrate] plan_count: 8, total_len: 215
+[s4_integrate] plan_count: 8, total_len: 191
+[redundancy] plan_count: 0, total_len: 0
+[balanced] plan_count: 23, total_len: 704
+[s3_integrate] plan_count: 23, total_len: 921
+[s4_integrate] plan_count: 23, total_len: 814
+[redundancy] plan_count: 2, total_len: 175
+[balanced] plan_count: 35, total_len: 1053
+[s3_integrate] plan_count: 29, total_len: 1516
+[s4_integrate] plan_count: 29, total_len: 1367
+[redundancy] plan_count: 3, total_len: 501
+[balanced] plan_count: 38, total_len: 1306
+[s3_integrate] plan_count: 10, total_len: 1181
+[s4_integrate] plan_count: 10, total_len: 1114
+[redundancy] plan_count: 2, total_len: 655
+[balanced] plan_count: 24, total_len: 926

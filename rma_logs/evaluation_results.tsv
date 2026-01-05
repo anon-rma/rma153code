@@ -1,0 +1,14 @@
+file	Exact (%)	Lev≤3 (%)
+it2_NR_tc.tsv	96.79	97.44
+it2_nonNR_tc.tsv	74.45	81.07
+it3_complex_1_tc.tsv	66.26	71.36
+it3_nonNR_tc.tsv	71.55	79.31
+it4_complex_1_tc.tsv	49.73	57.62
+it4_complex_2_tc.tsv	45.85	51.87
+it4_nonNR_tc.tsv	73.7	77.46
+it5_complex_1_tc.tsv	72.28	76.81
+it5_complex_2_tc.tsv	72.94	77.75
+it5_complex_3_tc.tsv	78.93	83.59
+it5_nonNR_tc.tsv	95.43	96.35
+it5_various_nonNR_tc.tsv	92.4	94.93
+Average	74.19	78.8

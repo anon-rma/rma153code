@@ -1,0 +1,12 @@
+[s3_integration] : 314 -> 215
+[s4_integration] : 215 -> 191
+[iteration data] : 704 -> 701
+[s3_integration] : 1327 -> 921
+[s4_integration] : 910 -> 814
+[iteration data] : 1053 -> 1033
+[s3_integration] : 2113 -> 1516
+[s4_integration] : 1484 -> 1367
+[iteration data] : 1306 -> 1261
+[s3_integration] : 1678 -> 1181
+[s4_integration] : 1176 -> 1114
+[iteration data] : 926 -> 904

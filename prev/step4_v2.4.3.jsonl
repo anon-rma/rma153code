@@ -1,0 +1,711 @@
+{"query": "Open content://documents/Notes.txt now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Notes.txt"}}}
+{"query": "Email content://documents/Notes.txt to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Notes.txt"]}}}
+{"query": "Text content://documents/Notes.txt to John saying 'Here is my new Notes document.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is my new Notes document.", "attachments": ["content://documents/Notes.txt"]}}}
+{"query": "Open content://documents/Annual_Report.pdf now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Annual_Report.pdf"}}}
+{"query": "Email content://documents/Annual_Report.pdf to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Annual_Report.pdf"]}}}
+{"query": "Text content://documents/Annual_Report.pdf to my manager saying 'Please review the Annual Report.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my manager", "message": "Please review the Annual Report.", "attachments": ["content://documents/Annual_Report.pdf"]}}}
+{"query": "Open content://documents/Draft.txt now.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Draft.txt"}}}
+{"query": "Email content://documents/Draft.txt to my boss.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "body": "content://documents/Draft.txt"}}}
+{"query": "Text content://documents/Draft.txt to John saying 'Here is the draft for review.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is the draft for review.", "attachments": ["content://documents/Draft.txt"]}}}
+{"query": "Open content://documents/Document1.txt now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Document1.txt"}}}
+{"query": "Email content://documents/Document1.txt to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Document1.txt"]}}}
+{"query": "Text content://documents/Document1.txt to John saying 'Here is the document you requested.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is the document you requested.", "attachments": ["content://documents/Document1.txt"]}}}
+{"query": "Open content://documents/Receipt.pdf now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Receipt.pdf"}}}
+{"query": "Email content://documents/Receipt.pdf to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Receipt.pdf"]}}}
+{"query": "Text content://documents/Receipt.pdf to John saying 'Please check your receipt.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Please check your receipt.", "attachments": ["content://documents/Receipt.pdf"]}}}
+{"query": "Open content://documents/Invoice.pdf now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Invoice.pdf"}}}
+{"query": "Email content://documents/Invoice.pdf to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Invoice.pdf"]}}}
+{"query": "Text content://documents/Invoice.pdf to John saying 'Please review the attached invoice.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Please review the attached invoice.", "attachments": ["content://documents/Invoice.pdf"]}}}
+{"query": "Open content://documents/VacationPhoto.jpg now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/VacationPhoto.jpg", "mime_type": "image/jpeg"}}}
+{"query": "Email content://documents/VacationPhoto.jpg to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/VacationPhoto.jpg"]}}}
+{"query": "Text content://documents/VacationPhoto.jpg to John saying 'Here is my vacation photo from my holiday!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is my vacation photo from my holiday!", "attachments": ["content://documents/VacationPhoto.jpg"]}}}
+{"query": "Open content://documents/Graphic.jpg now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Graphic.jpg", "mime_type": "image/jpeg"}}}
+{"query": "Email content://documents/Graphic.jpg to boss@example.com with subject 'Graphic Image' and message 'Please find the attached graphic image.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "boss@example.com", "subject": "Graphic Image", "body": "Please find the attached graphic image.", "attachments": ["content://documents/Graphic.jpg"]}}}
+{"query": "Text content://documents/Graphic.jpg to John saying 'Here is the graphic image you requested.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is the graphic image you requested.", "attachments": ["content://documents/Graphic.jpg"]}}}
+{"query": "Open content://documents/Essay.txt now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Essay.txt"}}}
+{"query": "Email content://documents/Essay.txt to my professor", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my professor", "attachments": ["content://documents/Essay.txt"]}}}
+{"query": "Text content://documents/Essay.txt to John saying 'Here is my newly created essay document.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is my newly created essay document.", "attachments": ["content://documents/Essay.txt"]}}}
+{"query": "Open content://documents/Summary.pdf now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://documents/Summary.pdf"}}}
+{"query": "Email content://documents/Summary.pdf to my boss", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my boss", "attachments": ["content://documents/Summary.pdf"]}}}
+{"query": "Text content://documents/Summary.pdf to John saying 'Please find the summary attached.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Please find the summary attached.", "attachments": ["content://documents/Summary.pdf"]}}}
+{"query": "Show me content://contacts/people/1234 contact card", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/1234"}}}
+{"query": "", "answer": {"error": "No phone number specified in the query. Please provide a phone number to dial."}}
+{"query": "Send a message to the contact at content://contacts/people/1234 saying 'Your email has been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/1234", "message": "Your email has been updated successfully."}}}
+{"query": "Email partner@example.com regarding our upcoming project discussion.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "partner@example.com", "subject": "our upcoming project discussion"}}}
+{"query": "Where is my business partner's office located on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "business partner's office"}}}
+{"query": "Show me content://contacts/people/5678 contact details to confirm the changes.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/5678"}}}
+{"query": "Call 555-1234", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "555-1234"}}}
+{"query": "Send 555-1234 a message saying 'Your contact details have been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "555-1234", "message": "Your contact details have been updated successfully."}}}
+{"query": "Email the contact at content://contacts/people/5678 to inform him that his phone has been updated to 555-1234 and his address to 456 Second St.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/5678", "body": "Your phone has been updated to 555-1234 and your address to 456 Second St."}}}
+{"query": "Where is 456 Second St on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "456 Second St"}}}
+{"query": "Show me content://contacts/people/9999 contact card", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/9999"}}}
+{"query": "", "answer": "I'm sorry, but I couldn't determine which number to dial. Could you please provide a phone number?"}
+{"query": "Send the contact at content://contacts/people/9999 a message saying 'Hi John Doe, your contact info has been updated successfully!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/9999", "message": "Hi John Doe, your contact info has been updated successfully!"}}}
+{"query": "Email john.doe@example.com to notify John Doe about his updated contact information.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john.doe@example.com", "body": "Notify John Doe about his updated contact information."}}}
+{"query": "Where is John Doe located?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "John Doe"}}}
+{"query": "Show me the contact card for content://contacts/people/2468 to view the latest details", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2468"}}}
+{"query": "", "answer": "I'm sorry, but I couldn't find a valid phone number to call in your query."}
+{"query": "Send the contact at content://contacts/people/2468 a message saying 'Your company information has been updated to ACME Corp.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2468", "message": "Your company information has been updated to ACME Corp."}}}
+{"query": "Send an email to the contact at content://contacts/people/2468 informing them that their company has been updated to ACME Corp.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2468", "body": "Your company has been updated to ACME Corp."}}}
+{"query": "Where is ACME Corp located?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "ACME Corp"}}}
+{"query": "Show me content://contacts/people/1357 contact card.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/1357"}}}
+{"query": "Call 123-4567", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "123-4567"}}}
+{"query": "Send 123-4567 a message saying 'Your record has been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "123-4567", "message": "Your record has been updated successfully."}}}
+{"query": "Email user@example.org to confirm that the contact record at content://contacts/people/1357 has been updated.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "user@example.org", "body": "The contact record at content://contacts/people/1357 has been updated."}}}
+{"query": "Where is the record updated at content://contacts/people/1357 on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "content://contacts/people/1357"}}}
+{"query": "Show me content://contacts/people/1122 contact card", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/1122"}}}
+{"query": "Call Jane Smith", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "Jane Smith"}}}
+{"query": "Send the contact at content://contacts/people/1122 a message saying 'Hello Jane, your contact details have been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/1122", "message": "Hello Jane, your contact details have been updated successfully."}}}
+{"query": "Email jane.smith@example.com about the updated contact details", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "jane.smith@example.com", "subject": "updated contact details"}}}
+{"query": "Can you show me where Jane Smith is on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Jane Smith"}}}
+{"query": "Show me content://contacts/people/3344 updated contact details", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/3344"}}}
+{"query": "", "answer": "Insufficient information: no phone number was provided in your query."}
+{"query": "Send the contact at content://contacts/people/3344 a message saying 'Hi, your address is now updated to 789 Park Avenue!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/3344", "message": "Hi, your address is now updated to 789 Park Avenue!"}}}
+{"query": "Email the contact at content://contacts/people/3344 regarding his new address at 789 Park Avenue.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/3344", "body": "His new address is 789 Park Avenue."}}}
+{"query": "Where is 789 Park Avenue on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Park Avenue"}}}
+{"query": "Show me the contact details of the contact at content://contacts/people/5566", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/5566"}}}
+{"query": "", "answer": "I'm sorry, but I couldn't find any phone number in your query."}
+{"query": "Send the contact at content://contacts/people/5566 a message saying 'Your contact details have been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/5566", "message": "Your contact details have been updated successfully."}}}
+{"query": "Email abcd@example.com regarding his updated contact details.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "abcd@example.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show me contact details for content://contacts/people/7788", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/7788"}}}
+{"query": "Call 321-7654", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "321-7654"}}}
+{"query": "Send 321-7654 a message saying 'Hi, your number has been updated successfully.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "321-7654", "message": "Hi, your number has been updated successfully."}}}
+{"query": "Email the contact at content://contacts/people/7788 regarding his updated phone number.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/7788", "body": "regarding his updated phone number"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show me content://contacts/people/9900 contact card", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/9900"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Send the contact at content://contacts/people/9900 a message saying 'Hi, your contact details have been updated with Tech Solutions at 100 Tech Park. Please confirm receipt.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/9900", "message": "Hi, your contact details have been updated with Tech Solutions at 100 Tech Park. Please confirm receipt."}}}
+{"query": "Email the contact at content://contacts/people/9900 regarding the updated company and address", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/9900", "subject": "updated company and address"}}}
+{"query": "Where is 100 Tech Park on the map?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "100 Tech Park"}}}
+{"query": "Open content://example/doc1 so I can view and continue editing it.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/doc1"}}}
+{"query": "Email content://example/doc1 to john@example.com with subject 'Here is your edited PDF' and message 'Please review the attached document.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john@example.com", "subject": "Here is your edited PDF", "body": "Please review the attached document.", "attachments": ["content://example/doc1"]}}}
+{"query": "Send content://example/doc1 to Bob in a text message saying 'Please review the PDF file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Bob", "message": "Please review the PDF file.", "attachments": ["content://example/doc1"]}}}
+{"query": "Create a new PDF document named EditedPDF.pdf then.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/pdf", "initial_name": "EditedPDF.pdf"}}}
+{"query": "Open content://docs/report.txt", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/report.txt"}}}
+{"query": "Email content://docs/report.txt to bob@example.com with subject 'Review Document' and say 'Please find the report attached.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob@example.com", "subject": "Review Document", "body": "Please find the report attached.", "attachments": ["content://docs/report.txt"]}}}
+{"query": "Send content://docs/report.txt to Alice in a text message saying 'Please review the attached file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alice", "message": "Please review the attached file.", "attachments": ["content://docs/report.txt"]}}}
+{"query": "Since you fetched my plain text document from content://docs/report.txt, can you create a new document with MIME type text/plain? Please name the new document 'New Document.txt'.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "New Document.txt"}}}
+{"query": "Open content://docs/photo.png", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/photo.png", "mime_type": "image/png"}}}
+{"query": "Email content://docs/photo.png to bob@example.com with subject 'Here is the image' and body 'Please see the attached image file.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob@example.com", "subject": "Here is the image", "body": "Please see the attached image file.", "attachments": ["content://docs/photo.png"]}}}
+{"query": "Send content://docs/photo.png to Sarah in a text message saying 'Check out this photo!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Sarah", "message": "Check out this photo!", "attachments": ["content://docs/photo.png"]}}}
+{"query": "Could you create a new document for the image file loaded and available for long-term access at URI: content://docs/photo.png with MIME type image/png and initial name NewPhoto.png?", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "image/png", "initial_name": "NewPhoto.png"}}}
+{"query": "Open content://example/doc1", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/doc1"}}}
+{"query": "Email content://example/doc1 and content://docs/report.txt to friend@example.com with subject 'Documents for Review' and the body 'Please review the attached documents.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "subject": "Documents for Review", "body": "Please review the attached documents.", "attachments": ["content://example/doc1", "content://docs/report.txt"]}}}
+{"query": "Send content://example/doc1 and content://docs/report.txt to Bob in a text message saying 'Here are the documents for review.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Bob", "message": "Here are the documents for review.", "attachments": ["content://example/doc1", "content://docs/report.txt"]}}}
+{"query": "Now that the PDF document at content://example/doc1 and the plain text file at content://docs/report.txt have been selected, please create a new text document named CombinedDocuments.txt for managing those files.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "CombinedDocuments.txt"}}}
+{"query": "Please reopen content://docs/office.docx", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/office.docx"}}}
+{"query": "Email content://docs/office.docx to colleague@example.com with the subject 'Report Draft' and body 'Attached is my draft report for review.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "colleague@example.com", "subject": "Report Draft", "body": "Attached is my draft report for review.", "attachments": ["content://docs/office.docx"]}}}
+{"query": "Send content://docs/office.docx to my colleague in a text message saying 'Please review the attached document.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my colleague", "message": "Please review the attached document.", "attachments": ["content://docs/office.docx"]}}}
+{"query": "Please create a new document named OfficeReport.docx for my report using the MIME type application/vnd.openxmlformats-officedocument.wordprocessingml.document.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "initial_name": "OfficeReport.docx"}}}
+{"query": "Open content://docs/sheet1.xlsx for editing.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/sheet1.xlsx"}}}
+{"query": "Email content://docs/sheet1.xlsx to alice@example.com with subject 'Spreadsheet Review' and body 'Please check out the attached file.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "subject": "Spreadsheet Review", "body": "Please check out the attached file.", "attachments": ["content://docs/sheet1.xlsx"]}}}
+{"query": "Send content://docs/sheet1.xlsx to John with a text message saying 'Please review the spreadsheet file for editing.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Please review the spreadsheet file for editing.", "attachments": ["content://docs/sheet1.xlsx"]}}}
+{"query": "Please create a new document with MIME type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet and initial name NewSpreadsheet.xlsx for editing.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "initial_name": "NewSpreadsheet.xlsx"}}}
+{"query": "Open content://docs/photo.png", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/photo.png", "mime_type": "image/png"}}}
+{"query": "Email content://docs/photo.png and content://docs/photo2.png to susan@example.com with subject 'Gallery' and body 'Here are the gallery images from my selection.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "susan@example.com", "subject": "Gallery", "body": "Here are the gallery images from my selection.", "attachments": ["content://docs/photo.png", "content://docs/photo2.png"]}}}
+{"query": "Send content://docs/photo.png and content://docs/photo2.png to John in a text message saying 'Here are the selected images for my gallery.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here are the selected images for my gallery.", "attachments": ["content://docs/photo.png", "content://docs/photo2.png"]}}}
+{"query": "Create a new document with MIME type 'image/png' and initial name 'NewPhoto.png' for my gallery.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "image/png", "initial_name": "NewPhoto.png"}}}
+{"query": "Open content://docs/report.txt", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/report.txt"}}}
+{"query": "Email content://docs/report.txt to bob@example.com with the subject 'Report Document' and say 'Please find attached the report file.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob@example.com", "subject": "Report Document", "body": "Please find attached the report file.", "attachments": ["content://docs/report.txt"]}}}
+{"query": "Send content://docs/report.txt to Bob in a text message saying 'Here's the report.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Bob", "message": "Here's the report.", "attachments": ["content://docs/report.txt"]}}}
+{"query": "Please create a new plain text document with the name New Document.txt.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "New Document.txt"}}}
+{"query": "Open content://example/doc1", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/doc1"}}}
+{"query": "Email content://example/doc1 and content://docs/data.xml to friend@example.com with the subject 'Documents attached' and body 'Please review these documents.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "subject": "Documents attached", "body": "Please review these documents.", "attachments": ["content://example/doc1", "content://docs/data.xml"]}}}
+{"query": "Send the persistent URIs, content://example/doc1 and content://docs/data.xml, to Bob in a text message with the message 'Please review the documents.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Bob", "message": "Please review the documents.", "attachments": ["content://example/doc1", "content://docs/data.xml"]}}}
+{"query": "Please create a new document by selecting a location for it, using the PDF MIME type 'application/pdf' and suggesting the name Report.pdf.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/pdf", "initial_name": "Report.pdf"}}}
+{"query": "Open content://docs/ebook.epub", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://docs/ebook.epub"}}}
+{"query": "Email content://docs/ebook.epub to john@example.com with subject 'Long-term eBook access' and body 'I have my eBook ready for your review, please see the attachment.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john@example.com", "subject": "Long-term eBook access", "body": "I have my eBook ready for your review, please see the attachment.", "attachments": ["content://docs/ebook.epub"]}}}
+{"query": "Send the eBook from URI content://docs/ebook.epub to my friend Lisa with a text message saying 'Here's the eBook I mentioned.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Lisa", "message": "Here's the eBook I mentioned.", "attachments": ["content://docs/ebook.epub"]}}}
+{"query": "Please create a new document for the eBook opened at URI content://docs/ebook.epub using MIME type application/epub+zip and suggest the name My eBook Copy.epub.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/epub+zip", "initial_name": "My eBook Copy.epub"}}}
+{"query": "Open content://temp/photo.jpg.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/photo.jpg", "mime_type": "image/jpeg"}}}
+{"query": "Email content://temp/photo.jpg to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://temp/photo.jpg"]}}}
+{"query": "Text content://temp/photo.jpg to me saying 'Here's the image.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here's the image.", "attachments": ["content://temp/photo.jpg"]}}}
+{"query": "Please create a new image document using the image file from content://temp/photo.jpg with MIME type image/jpeg and initial name 'photo.jpg'.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "image/jpeg", "initial_name": "photo.jpg"}}}
+{"query": "Open content://temp/video.mp4 for me", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/video.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email content://temp/video.mp4 to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://temp/video.mp4"]}}}
+{"query": "Text content://temp/video.mp4 to me saying 'Here's the video.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here's the video.", "attachments": ["content://temp/video.mp4"]}}}
+{"query": "Create a new document with mime type 'video/mp4' and initial name 'New Video Clip.mp4' then", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "video/mp4", "initial_name": "New Video Clip.mp4"}}}
+{"query": "Open content://temp/music1.mp3", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/music1.mp3", "mime_type": "audio/mpeg"}}}
+{"query": "Email content://temp/music1.mp3, content://temp/music2.mp3 to my friend", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my friend", "attachments": ["content://temp/music1.mp3", "content://temp/music2.mp3"]}}}
+{"query": "Text content://temp/music1.mp3, content://temp/music2.mp3 to my phone saying 'Enjoy these tunes!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my phone", "message": "Enjoy these tunes!", "attachments": ["content://temp/music1.mp3", "content://temp/music2.mp3"]}}}
+{"query": "Create a new text document with mime type \"text/plain\" and initial name \"Playlist.txt\" to store the multiple audio files retrieved: content://temp/music1.mp3, content://temp/music2.mp3.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "Playlist.txt"}}}
+{"query": "Show me content://example/doc.txt.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/doc.txt"}}}
+{"query": "Email content://example/doc.txt to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://example/doc.txt"]}}}
+{"query": "Text content://example/doc.txt to me saying 'Here's the file you selected.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here's the file you selected.", "attachments": ["content://example/doc.txt"]}}}
+{"query": "Since the file selected 'content://example/doc.txt' doesn't suit my email, please create a new text document named EmailAttachment.txt.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "EmailAttachment.txt"}}}
+{"query": "Show me content://temp/photo.jpg", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/photo.jpg", "mime_type": "image/jpeg"}}}
+{"query": "Email content://temp/photo.jpg, content://temp/photo2.jpg to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://temp/photo.jpg", "content://temp/photo2.jpg"]}}}
+{"query": "Text content://temp/photo.jpg, content://temp/photo2.jpg to me saying 'Here are the photos for the collage project.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here are the photos for the collage project.", "attachments": ["content://temp/photo.jpg", "content://temp/photo2.jpg"]}}}
+{"query": "Create a new image document titled Collage.jpg to compile the photos located at content://temp/photo.jpg and content://temp/photo2.jpg for my collage project.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "image/jpeg", "initial_name": "Collage.jpg"}}}
+{"query": "Please open content://temp/video.mp4", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/video.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email video files ready: content://temp/video.mp4, content://temp/video2.mp4 to colleague@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "colleague@example.com", "attachments": ["content://temp/video.mp4", "content://temp/video2.mp4"]}}}
+{"query": "Text content://temp/video.mp4, content://temp/video2.mp4 to me saying 'Here are the videos for your montage.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here are the videos for your montage.", "attachments": ["content://temp/video.mp4", "content://temp/video2.mp4"]}}}
+{"query": "Since the video files content://temp/video.mp4 and content://temp/video2.mp4 are ready, please create a new document with MIME type text/plain and an initial name of MontageProject.txt for my montage project.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "text/plain", "initial_name": "MontageProject.txt"}}}
+{"query": "Play the audio file from content://temp/audio.mp3.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://temp/audio.mp3", "mime_type": "audio/mpeg"}}}
+{"query": "Email content://temp/audio.mp3 to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://temp/audio.mp3"]}}}
+{"query": "Text content://temp/audio.mp3 to me saying 'Listen to this audio file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Listen to this audio file.", "attachments": ["content://temp/audio.mp3"]}}}
+{"query": "Please create a new document with MIME type audio/mpeg and name NewAudio.mp3 to store the audio file fetched at content://temp/audio.mp3.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "audio/mpeg", "initial_name": "NewAudio.mp3"}}}
+{"query": "Open content://example/file.pdf.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/file.pdf"}}}
+{"query": "Email content://example/file.pdf to alice@example.com with the attached file.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://example/file.pdf"]}}}
+{"query": "Text content://example/file.pdf to me saying 'Here's the file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Here's the file.", "attachments": ["content://example/file.pdf"]}}}
+{"query": "Create a new document with MIME type application/pdf and initial name 'NewFile.pdf'.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/pdf", "initial_name": "NewFile.pdf"}}}
+{"query": "Show me content://example/file.pdf.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/file.pdf"}}}
+{"query": "Email content://example/file.pdf to alice@example.com with subject \"Your PDF document\" and body \"Attached is the PDF file you requested.\"", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "subject": "Your PDF document", "body": "Attached is the PDF file you requested.", "attachments": ["content://example/file.pdf"]}}}
+{"query": "Text content://example/file.pdf to my friend saying 'Please review the attached PDF file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Please review the attached PDF file.", "attachments": ["content://example/file.pdf"]}}}
+{"query": "Create a new PDF document named Report.pdf.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/pdf", "initial_name": "Report.pdf"}}}
+{"query": "Please open content://example/doc.txt and content://example/file.pdf for me.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/doc.txt"}}}
+{"query": "Please open content://example/doc.txt and content://example/file.pdf for me.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/file.pdf"}}}
+{"query": "Email content://example/doc.txt, content://example/file.pdf to my colleague", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my colleague", "attachments": ["content://example/doc.txt", "content://example/file.pdf"]}}}
+{"query": "Text Multiple PDF files selected: content://example/doc.txt, content://example/file.pdf to my colleague saying 'Please review the attached PDF files.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my colleague", "message": "Please review the attached PDF files.", "attachments": ["content://example/doc.txt", "content://example/file.pdf"]}}}
+{"query": "Please create a new PDF document with MIME type application/pdf, named CombinedDocuments.pdf, using the selected files at content://example/doc.txt and content://example/file.pdf.", "answer": {"id": 0, "name": "ACTION_CREATE_DOCUMENT", "arguments": {"mime_type": "application/pdf", "initial_name": "CombinedDocuments.pdf"}}}
+{"query": "Email content://documents/report.pdf to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://documents/report.pdf"]}}}
+{"query": "Share content://documents/report.pdf in a text message with Alex saying 'Please review the attached report.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Please review the attached report.", "attachments": ["content://documents/report.pdf"]}}}
+{"query": "Email content://gallery/pic01.jpg to mom", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "mom", "attachments": ["content://gallery/pic01.jpg"]}}}
+{"query": "Share content://gallery/pic01.jpg in a text message to Alex saying 'Hey, check out this image!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Hey, check out this image!", "attachments": ["content://gallery/pic01.jpg"]}}}
+{"query": "Email the video at content://videos/movie.mp4 to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://videos/movie.mp4"]}}}
+{"query": "Share content://videos/movie.mp4 via text message with Alex saying 'Check out this video!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Check out this video!", "attachments": ["content://videos/movie.mp4"]}}}
+{"query": "Email content://music/song.mp3 to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://music/song.mp3"]}}}
+{"query": "Share content://music/song.mp3 in a text message with Alex saying 'Hey, check out this song!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Hey, check out this song!", "attachments": ["content://music/song.mp3"]}}}
+{"query": "Email the document at content://docs/notes.txt to friend@example.com as an attachment.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://docs/notes.txt"]}}}
+{"query": "Send the document located at content://docs/notes.txt in a text message to Alex with the message 'Take a look at this note.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Take a look at this note.", "attachments": ["content://docs/notes.txt"]}}}
+{"query": "Email content://ebooks/novel.epub to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://ebooks/novel.epub"]}}}
+{"query": "Share content://ebooks/novel.epub in a text message with Sarah saying 'I just started reading this ebook and thought you might like it.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Sarah", "message": "I just started reading this ebook and thought you might like it.", "attachments": ["content://ebooks/novel.epub"]}}}
+{"query": "Email content://downloads/music.flac to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://downloads/music.flac"]}}}
+{"query": "Share content://downloads/music.flac in a text message with Alex saying 'Listen to this track!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Listen to this track!", "attachments": ["content://downloads/music.flac"]}}}
+{"query": "Email content://gallery/snapshot.png to alice@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "attachments": ["content://gallery/snapshot.png"]}}}
+{"query": "Share content://gallery/snapshot.png in a text message to John with the message 'Check out this snapshot!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Check out this snapshot!", "attachments": ["content://gallery/snapshot.png"]}}}
+{"query": "Email content://media/video.avi to john@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john@example.com", "attachments": ["content://media/video.avi"]}}}
+{"query": "Share the media file at content://media/video.avi in a text message with John saying 'Check out this video!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Check out this video!", "attachments": ["content://media/video.avi"]}}}
+{"query": "Email content://files/readme.md to friend@example.com.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "attachments": ["content://files/readme.md"]}}}
+{"query": "Share the text file located at content://files/readme.md in a text message with John saying 'Please review the file.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Please review the file.", "attachments": ["content://files/readme.md"]}}}
+{"query": "Set an alarm for 7:30 AM using the ringtone content://media/ringtone01.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Use content://media/ringtone01 for an alarm", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01", "mime_type": "audio/mpeg"}}}
+{"query": "Set an alarm for 7:30 AM using content://media/ringtone01 as the ringtone", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01", "mime_type": "audio/mpeg"}}}
+{"query": "Use content://media/ringtone01 for an alarm", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Preview content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Use content://media/ringtone01 for an alarm", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Set an alarm for 7:30 AM using content://media/ringtone01 as the ringtone", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Set an alarm for 7:30 AM using content://media/ringtone01 as the ringtone.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01", "mime_type": "audio/mpeg"}}}
+{"query": "Set an alarm for 7:30 AM using content://media/ringtone01", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Set an alarm for 7:00 AM with content://media/ringtone01 as the ringtone", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 0, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Set an alarm for 7:30 AM using content://media/ringtone01 as the ringtone.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 30, "EXTRA_RINGTONE": "content://media/ringtone01"}}}
+{"query": "Play content://media/ringtone01 now", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://media/ringtone01"}}}
+{"query": "Show me content://example/uri", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to assistant@example.com with the photo attached.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "assistant@example.com", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to my friend saying 'Check out this photo!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Check out this photo!", "attachments": ["content://example/uri"]}}}
+{"query": "Show me content://example/uri", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "body": "content://example/uri"}}}
+{"query": "Text content://example/uri to my friend saying 'Hey, check out the photo I just captured!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Hey, check out the photo I just captured!", "attachments": ["content://example/uri"]}}}
+{"query": "Show me content://myphotos/2023/summer", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://myphotos/2023/summer"}}}
+{"query": "Email content://myphotos/2023/summer to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "attachments": ["content://myphotos/2023/summer"]}}}
+{"query": "Text content://myphotos/2023/summer to John saying 'Check out the summer photo.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Check out the summer photo.", "attachments": ["content://myphotos/2023/summer"]}}}
+{"query": "Show me content://storage/photos/new", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://storage/photos/new"}}}
+{"query": "Email content://storage/photos/new to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "body": "content://storage/photos/new"}}}
+{"query": "Text the image captured and saved to content://storage/photos/new as requested to John saying 'Here is the captured image.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here is the captured image.", "attachments": ["content://storage/photos/new"]}}}
+{"query": "Show me content://app/images/first_img.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://app/images/first_img"}}}
+{"query": "Email content://app/images/first_img to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "attachments": ["content://app/images/first_img"]}}}
+{"query": "Text content://app/images/first_img to my friend saying 'Here's the picture I just captured!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Here's the picture I just captured!", "attachments": ["content://app/images/first_img"]}}}
+{"query": "Show me content://example/uri.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "body": "content://example/uri"}}}
+{"query": "Text the photo at content://example/uri to John saying 'Here's the photo you asked for.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "John", "message": "Here's the photo you asked for.", "attachments": ["content://example/uri"]}}}
+{"query": "Show me content://user/album/img1.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://user/album/img1"}}}
+{"query": "Email the snapshot saved at content://user/album/img1 to john.doe@example.com with the image attached.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john.doe@example.com", "attachments": ["content://user/album/img1"]}}}
+{"query": "Text content://user/album/img1 to +1234567890 with a message saying 'Here is your snapshot.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "+1234567890", "message": "Here is your snapshot.", "attachments": ["content://user/album/img1"]}}}
+{"query": "Show me content://example/uri", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to my friend", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my friend", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to my friend saying 'Check out this shot!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Check out this shot!", "attachments": ["content://example/uri"]}}}
+{"query": "Show me content://example/uri", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email the image saved at content://example/uri to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to Alex saying 'Here's the photo I just took.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "Alex", "message": "Here's the photo I just took.", "attachments": ["content://example/uri"]}}}
+{"query": "Show me content://photos/private/album", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://photos/private/album"}}}
+{"query": "Email content://photos/private/album to my assistant", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my assistant", "body": "content://photos/private/album"}}}
+{"query": "Text content://photos/private/album to my friend saying 'Check out this photo!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "Check out this photo!", "attachments": ["content://photos/private/album"]}}}
+{"query": "Show content://contacts/people/kevin info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/kevin"}}}
+{"query": "Call 111-222-3333 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "111-222-3333"}}}
+{"query": "Text 111-222-3333 saying 'Hey Kevin, I've added you as a contact!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "111-222-3333", "message": "Hey Kevin, I've added you as a contact!"}}}
+{"query": "Email kevin@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "kevin@example.com"}}}
+{"query": "Could you edit the contact with URI content://contacts/people/kevin to add his company 'Acme Inc.' and his address '456 Elm St'?", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/kevin", "contact_info": {"company": "Acme Inc.", "address": "456 Elm St"}}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show content://contacts/people/alice.smith info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/alice.smith"}}}
+{"query": "Call 999-888-7777 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "999-888-7777"}}}
+{"query": "Text 999-888-7777 saying 'Hi Alice, your contact has been added successfully!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "999-888-7777", "message": "Hi Alice, your contact has been added successfully!"}}}
+{"query": "Email her", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "her"}}}
+{"query": "Add email to content://contacts/people/alice.smith. 'alice.smith@example.com'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/alice.smith", "contact_info": {"email": "alice.smith@example.com"}}}}
+{"query": "Open 123 Maple St. on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "123 Maple St."}}}
+{"query": "Show content://contacts/people/bob info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/bob"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Text content://contacts/people/bob saying 'Hi Bob, your contact has been successfully added!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/bob", "message": "Hi Bob, your contact has been successfully added!"}}}
+{"query": "Email bob.smith@work.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob.smith@work.com"}}}
+{"query": "Add phone number '555-1234' and company 'Acme Corp' to content://contacts/people/bob.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/bob", "contact_info": {"phone": "555-1234", "company": "Acme Corp"}}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show content://contacts/people/clara.oswald contact info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/clara.oswald"}}}
+{"query": "Call 555-1234 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "555-1234"}}}
+{"query": "Text 555-1234 saying 'Hi Clara, welcome to our contacts!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "555-1234", "message": "Hi Clara, welcome to our contacts!"}}}
+{"query": "", "answer": {"id": 0, "name": "send_email", "arguments": {}}}
+{"query": "Add email for contact content://contacts/people/clara.oswald 'clara@oswald.com'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/clara.oswald", "contact_info": {"email": "clara@oswald.com"}}}}
+{"query": "Open 42 Baker Street on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "42 Baker Street"}}}
+{"query": "Show content://contacts/people/derek info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/derek"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Text content://contacts/people/derek saying 'Hi Derek, your contact has been added successfully!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/derek", "message": "Hi Derek, your contact has been added successfully!"}}}
+{"query": "Email derek@mail.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "derek@mail.com"}}}
+{"query": "Add phone number to the contact with URI content://contacts/people/derek with '987-654-3210'.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/derek", "contact_info": {"phone": "987-654-3210"}}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show content://contacts/people/emmett info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/emmett"}}}
+{"query": "Call 321-654-0987 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "321-654-0987"}}}
+{"query": "Text 321-654-0987 saying 'Hey Emmett, great to be in touch!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "321-654-0987", "message": "Hey Emmett, great to be in touch!"}}}
+{"query": "", "answer": "Insufficient details provided in the query to compose an email."}
+{"query": "Add email content://contacts/people/emmett. 'emmett@example.com'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/emmett", "contact_info": {"email": "emmett@example.com"}}}}
+{"query": "Open Corner Road on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Corner Road"}}}
+{"query": "Show content://contacts/people/fiona.gallagher info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/fiona.gallagher"}}}
+{"query": "Call 888-777-6666 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "888-777-6666"}}}
+{"query": "Text 888-777-6666 saying 'Hi Fiona, your details have been added to my contacts!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "888-777-6666", "message": "Hi Fiona, your details have been added to my contacts!"}}}
+{"query": "Email fiona@shameless.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "fiona@shameless.com"}}}
+{"query": "Add company 'Gallagher Enterprises' to content://contacts/people/fiona.gallagher.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/fiona.gallagher", "contact_info": {"company": "Gallagher Enterprises"}}}}
+{"query": "Open 10 South St on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "10 South St"}}}
+{"query": "Show content://contacts/people/george info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/george"}}}
+{"query": "Call 444-555-6666 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "444-555-6666"}}}
+{"query": "Text 444-555-6666 saying 'Hi George, welcome!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "444-555-6666", "message": "Hi George, welcome!"}}}
+{"query": "", "answer": "Insufficient details in the query to infer any email parameters."}
+{"query": "Add email to the contact with URI content://contacts/people/george: 'george@example.com'.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/george", "contact_info": {"email": "george@example.com"}}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show the contact details for contact at content://contacts/people/helga", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/helga"}}}
+{"query": "Call 777-888-9999 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "777-888-9999"}}}
+{"query": "Text 777-888-9999 saying 'Hello Helga, welcome aboard!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "777-888-9999", "message": "Hello Helga, welcome aboard!"}}}
+{"query": "Email helga@mail.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "helga@mail.com"}}}
+{"query": "Add address on content://contacts/people/helga. '123 Main St'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/helga", "contact_info": {"address": "123 Main St"}}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Show content://contacts/people/ingrid info", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/ingrid"}}}
+{"query": "Call 222-333-4444 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "222-333-4444"}}}
+{"query": "Text 222-333-4444 saying 'Hi Ingrid, your office number has been saved!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "222-333-4444", "message": "Hi Ingrid, your office number has been saved!"}}}
+{"query": "Compose and send an email to Ingrid using her contact details from content://contacts/people/ingrid.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/ingrid"}}}
+{"query": "Add email and company information to contact content://contacts/people/ingrid, with 'ingrid@example.com' as email and 'TechCorp' as company.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/ingrid", "contact_info": {"email": "ingrid@example.com", "company": "TechCorp"}}}}
+{"query": "Open Ingrid's office on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Ingrid's office"}}}
+{"query": "Where is Office exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Office"}}}
+{"query": "Email event 'Team Sync' added to your calendar at Office from 1700000000000 to 1700003600000. Agenda: Discuss project statuses. to team@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "team@example.com", "subject": "Team Sync", "body": "Added to your calendar at Office from 1700000000000 to 1700003600000. Agenda: Discuss project statuses."}}}
+{"query": "Text me the 'Team Sync' event details, scheduled at Office from 1700000000000 to 1700003600000 with agenda 'Discuss project statuses'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Team Sync event details:\nLocation: Office\nStart: 1700000000000\nEnd: 1700003600000\nAgenda: Discuss project statuses"}}}
+{"query": "Where is Client Office exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Client Office"}}}
+{"query": "Email the event 'Client Call' successfully added at Client Office from 1700100000000 to 1700103600000 with details Discuss contract details to tim@gmail.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "tim@gmail.com", "subject": "Client Call", "body": "Event 'Client Call' successfully added at Client Office from 1700100000000 to 1700103600000 with details: Discuss contract details"}}}
+{"query": "Text me the event 'Client Call' successfully added at Client Office from 1700100000000 to 1700103600000. Details: Discuss contract details.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Event 'Client Call' successfully added at Client Office from 1700100000000 to 1700103600000. Details: Discuss contract details."}}}
+{"query": "Where is 123 Clinic Rd exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "123 Clinic Rd"}}}
+{"query": "Email event 'Doctor Appointment' at 123 Clinic Rd scheduled from 1700200000000 to 1700203600000. Note: Annual check-up to doctor@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "doctor@example.com", "subject": "Doctor Appointment", "body": "Event at 123 Clinic Rd scheduled from 1700200000000 to 1700203600000. Annual check-up"}}}
+{"query": "Text me the details of the 'Doctor Appointment' event at 123 Clinic Rd scheduled from 1700200000000 to 1700203600000. Note: Annual check-up.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Doctor Appointment event at 123 Clinic Rd scheduled from 1700200000000 to 1700203600000. Note: Annual check-up."}}}
+{"query": "Where is the event 'Lunch with Sarah' exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Lunch with Sarah"}}}
+{"query": "Email the event 'Lunch with Sarah' that was added from 1700300000000 to 1700303600000 with the agenda 'Catch up over lunch.' to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "subject": "Lunch with Sarah", "body": "Event Time: 1700300000000 to 1700303600000\nAgenda: Catch up over lunch."}}}
+{"query": "Text me the event 'Lunch with Sarah' added from 1700300000000 to 1700303600000 with the agenda 'Catch up over lunch.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Lunch with Sarah added from 1700300000000 to 1700303600000 with the agenda Catch up over lunch."}}}
+{"query": "Where is the event 'Project Deadline' located exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Project Deadline"}}}
+{"query": "Email event 'Project Deadline' scheduled from 1700400000000 to 1700403600000 with details 'Submit final report by email' to manager@example.com.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "manager@example.com", "subject": "Project Deadline", "body": "Scheduled from 1700400000000 to 1700403600000 with details: Submit final report by email"}}}
+{"query": "Text me the event details for 'Project Deadline' added from 1700400000000 to 1700403600000 with details 'Submit final report by email'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Event 'Project Deadline' scheduled from 1700400000000 to 1700403600000. Details: Submit final report by email."}}}
+{"query": "Where is Fitness Center exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Fitness Center"}}}
+{"query": "Email event 'Yoga Class' scheduled at Fitness Center from 1700500000000 to 1700503600000 with details 'Evening yoga session' to participant@example.com with subject 'Yoga Class Details'.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "participant@example.com", "subject": "Yoga Class Details", "body": "Event 'Yoga Class' scheduled at Fitness Center from 1700500000000 to 1700503600000 with details 'Evening yoga session'."}}}
+{"query": "Text me the event 'Yoga Class' scheduled at Fitness Center from 1700500000000 to 1700503600000. Details: Evening yoga session.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Yoga Class at Fitness Center from 1700500000000 to 1700503600000. Details: Evening yoga session."}}}
+{"query": "Where is Downtown Office exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Downtown Office"}}}
+{"query": "Email the event 'Board Meeting' set at Downtown Office from 1700600000000 to 1700607200000 with the agenda Quarterly financial review to boardmembers@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "boardmembers@example.com", "subject": "Board Meeting", "body": "Event Details:\nLocation: Downtown Office\nStart: 1700600000000\nEnd: 1700607200000\nAgenda: Quarterly financial review"}}}
+{"query": "Text me the event 'Board Meeting' set at Downtown Office from 1700600000000 to 1700607200000. Agenda: Quarterly financial review.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Event 'Board Meeting' at Downtown Office from 1700600000000 to 1700607200000. Agenda: Quarterly financial review."}}}
+{"query": "Where is John's house exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "John's house"}}}
+{"query": "Email the event 'Birthday Party' scheduled at his house from 1700700000000 to 1700703600000 with the note Celebrating John's birthday to tim@gmail.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "tim@gmail.com", "subject": "Birthday Party", "body": "Event scheduled at his house from 1700700000000 to 1700703600000. Note: Celebrating John's birthday"}}}
+{"query": "Text me the 'Birthday Party' event details scheduled at his house from 1700700000000 to 1700703600000, celebrating John's birthday.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Birthday Party event details scheduled at his house from 1700700000000 to 1700703600000, celebrating John's birthday."}}}
+{"query": "Where is the Supermarket exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Supermarket"}}}
+{"query": "Email event 'Grocery Shopping' at Supermarket from 1700800000000 to 1700803600000 with details: Buy weekly groceries to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "subject": "Grocery Shopping", "body": "Event at Supermarket from 1700800000000 to 1700803600000\nDetails: Buy weekly groceries"}}}
+{"query": "Text me the 'Grocery Shopping' event details at Supermarket with note 'Buy weekly groceries'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Grocery Shopping event details at Supermarket. Note: Buy weekly groceries."}}}
+{"query": "Where is Dentist Visit taking place exactly?", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Dentist Visit"}}}
+{"query": "Email event 'Dentist Visit' scheduled from 1700900000000 to 1700903600000 with note: Routine dental check-up to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "subject": "Dentist Visit", "body": "Scheduled from 1700900000000 to 1700903600000. Note: Routine dental check-up"}}}
+{"query": "Text me the event details for 'Dentist Visit' scheduled from 1700900000000 to 1700903600000 with the note 'Routine dental check-up'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Event: Dentist Visit. Scheduled from 1700900000000 to 1700903600000. Note: Routine dental check-up."}}}
+{"query": "Show me the details of the contact at content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Edit the contact with URI content://contacts/people/2 info", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Get content://contacts/people/2", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/people/2"}}}
+{"query": "Dial content://contacts/people/2", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/2"}}}
+{"query": "Text content://contacts/people/2 saying 'Hi, how are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2", "message": "Hi, how are you?"}}}
+{"query": "Compose and send an email to the contact at content://contacts/people/2.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2"}}}
+{"query": "Show me the details of the contact with URI content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Edit the contact with URI content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Get content://contacts/people/2.", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/people/2"}}}
+{"query": "Call the contact fetched from content://contacts/people/2.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/2"}}}
+{"query": "Text contact fetched: content://contacts/people/2. with the message 'Hi, how are you doing today?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2", "message": "Hi, how are you doing today?"}}}
+{"query": "Send an email to contact fetched: content://contacts/people/2.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2"}}}
+{"query": "Show me the details of the contact with URI content://contacts/phone/14.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/phone/14"}}}
+{"query": "Edit the contact's info using the phone number URI content://contacts/phone/14.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/phone/14"}}}
+{"query": "Get content://contacts/phone/14", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/phone/14"}}}
+{"query": "Call content://contacts/phone/14.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/phone/14"}}}
+{"query": "Text content://contacts/phone/14 saying 'Hello! How are you doing today?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/phone/14", "message": "Hello! How are you doing today?"}}}
+{"query": "Send an email to content://contacts/phone/14.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/phone/14"}}}
+{"query": "Show me the details of the contact at content://example/uri.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Edit the contact info for the email address retrieved from content://example/uri.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Get content://example/uri", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://example/uri"}}}
+{"query": "", "answer": "I'm sorry, but I couldn't identify any phone number to dial. Could you please provide a phone number?"}
+{"query": "Send a message to content://example/uri. saying 'Are you available for a meeting tomorrow?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://example/uri", "message": "Are you available for a meeting tomorrow?"}}}
+{"query": "Send an email to content://example/uri.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://example/uri"}}}
+{"query": "Show me the details of the contact at content://example/uri.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Edit the info of the contact with URI content://example/uri.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Get content://example/uri.", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://example/uri"}}}
+{"query": "Call content://example/uri.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://example/uri"}}}
+{"query": "Send a message to content://example/uri saying 'Hello, are you free to meet?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://example/uri", "message": "Hello, are you free to meet?"}}}
+{"query": "Send an email to content://example/uri.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://example/uri"}}}
+{"query": "Show me the details of the contact at content://example/uri", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Edit the contact's info by pre-filling the address field with the selected postcard address from content://example/uri.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://example/uri", "contact_info": {"address": "selected postcard address"}}}}
+{"query": "Get content://example/uri", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://example/uri"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Send a message to the contact using the address from 'The address for your postcard has been selected: content://example/uri.' saying 'Your postcard is on its way!' and attach the URI 'content://example/uri'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://example/uri", "message": "Your postcard is on its way!", "attachments": ["content://example/uri"]}}}
+{"query": "Send a message to content://example/uri.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://example/uri"}}}
+{"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}
+{"query": "Edit the contact details for the contact with URI content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Get content://contacts/people/2.", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/people/2"}}}
+{"query": "Call content://contacts/people/2.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/2"}}}
+{"query": "Send a text message to contact with URI content://contacts/people/2 saying 'Hello, are you free for lunch today?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2", "message": "Hello, are you free for lunch today?"}}}
+{"query": "Send an email to content://contacts/people/2.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2."}}}
+{"query": "Show me the details of the selected phone detail with URI content://contacts/phone/14.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/phone/14"}}}
+{"query": "Edit the info for the phone detail with URI content://contacts/phone/14.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/phone/14"}}}
+{"query": "Get content://contacts/phone/14", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/phone/14"}}}
+{"query": "Call content://contacts/phone/14", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/phone/14"}}}
+{"query": "Text content://contacts/phone/14 saying 'Hello! How are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/phone/14", "message": "Hello! How are you?"}}}
+{"query": "Send an email to content://contacts/phone/14.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/phone/14"}}}
+{"query": "Show me the details of the contact with URI content://example/uri.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Edit the email info for the contact with URI content://example/uri.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://example/uri"}}}
+{"query": "Get content://example/uri", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://example/uri"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Send content://example/uri a message saying 'Hello, how are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://example/uri", "message": "Hello, how are you?"}}}
+{"query": "Send an email to content://example/uri with subject 'Meeting Reminder', body 'Just a reminder for our meeting tomorrow', and attach the file 'file://document/path/mydoc.pdf'.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://example/uri", "subject": "Meeting Reminder", "body": "Just a reminder for our meeting tomorrow", "attachments": ["file://document/path/mydoc.pdf"]}}}
+{"query": "Show me the details for the contact at content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Edit the contact info for the contact at content://contacts/people/2.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2"}}}
+{"query": "Get content://contacts/people/2", "answer": {"id": 0, "name": "get_contact_info_from_uri", "arguments": {"data_uri": "content://contacts/people/2"}}}
+{"query": "Call content://contacts/people/2", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/2"}}}
+{"query": "Text contact with URI content://contacts/people/2 saying 'Hello, hope you're well!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2", "message": "Hello, hope you're well!"}}}
+{"query": "Send an email to content://contacts/people/2.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2"}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Show alarms", "answer": {"id": 0, "name": "ACTION_SHOW_ALARMS", "arguments": {}}}
+{"query": "Please set an alarm for 9:00 AM with the label 'Team Meeting'.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 9, "EXTRA_MINUTES": 0, "EXTRA_MESSAGE": "Team Meeting"}}}
+{"query": "Since I've seen the displayed alarms [6:30 AM - Gym, 9:45 AM - Conference Call], please add a new alarm for 10:00 AM with the message 'Work Alarm' that repeats on Monday, Wednesday, and Friday, with vibration turned off, using the ringtone 'ringtone://work', and skip the clock app UI confirmation.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 10, "EXTRA_MINUTES": 0, "EXTRA_MESSAGE": "Work Alarm", "EXTRA_DAYS": ["Monday", "Wednesday", "Friday"], "EXTRA_VIBRATE": false, "EXTRA_RINGTONE": "ringtone://work", "EXTRA_SKIP_UI": true}}}
+{"query": "Set an alarm for 8:15 AM with the label 'Commute'.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 8, "EXTRA_MINUTES": 15, "EXTRA_MESSAGE": "Commute"}}}
+{"query": "Set an alarm for 9:00 AM with a breakfast reminder", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 9, "EXTRA_MINUTES": 0, "EXTRA_MESSAGE": "breakfast reminder"}}}
+{"query": "Set an alarm for 8:30 AM with the label 'Morning Workout' that repeats on Monday, Wednesday, and Friday, disable vibrate and skip UI confirmation.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 8, "EXTRA_MINUTES": 30, "EXTRA_MESSAGE": "Morning Workout", "EXTRA_DAYS": ["Monday", "Wednesday", "Friday"], "EXTRA_VIBRATE": false, "EXTRA_SKIP_UI": true}}}
+{"query": "Set an alarm for 9:00 AM with the message 'Breakfast'.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 9, "EXTRA_MINUTES": 0, "EXTRA_MESSAGE": "Breakfast"}}}
+{"query": "Set an alarm for 6:15 AM with the label 'Gym' on Monday, Wednesday, and Friday, disable vibration, and skip the UI.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 6, "EXTRA_MINUTES": 15, "EXTRA_MESSAGE": "Gym", "EXTRA_DAYS": ["Monday", "Wednesday", "Friday"], "EXTRA_VIBRATE": false, "EXTRA_SKIP_UI": true}}}
+{"query": "Set an alarm for 7:00 AM with label 'Wake Up' that repeats on Monday, Tuesday, Wednesday, Thursday, and Friday.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 7, "EXTRA_MINUTES": 0, "EXTRA_MESSAGE": "Wake Up", "EXTRA_DAYS": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]}}}
+{"query": "Set an alarm for 9:15 AM with the alarm message 'Meeting Reminder' on Monday and Tuesday, with EXTRA_SKIP_UI set to true.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 9, "EXTRA_MINUTES": 15, "EXTRA_MESSAGE": "Meeting Reminder", "EXTRA_DAYS": ["Monday", "Tuesday"], "EXTRA_SKIP_UI": true}}}
+{"query": "Set an alarm for 6:45 AM with the label 'Morning workout', repeating on Monday and Wednesday, with vibration enabled and UI confirmation skipped.", "answer": {"id": 0, "name": "ACTION_SET_ALARM", "arguments": {"EXTRA_HOUR": 6, "EXTRA_MINUTES": 45, "EXTRA_MESSAGE": "Morning workout", "EXTRA_DAYS": ["Monday", "Wednesday"], "EXTRA_VIBRATE": true, "EXTRA_SKIP_UI": true}}}
+{"query": "Play content://example/uri back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://example/uri"}}}
+{"query": "Play content://videos/myclip.mp4 back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://videos/myclip.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email content://videos/myclip.mp4 to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://videos/myclip.mp4"]}}}
+{"query": "Send content://videos/myclip.mp4 to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "", "attachments": ["content://videos/myclip.mp4"]}}}
+{"query": "Play content://example/uri back.", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "body": "content://example/uri"}}}
+{"query": "Text content://example/uri to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://example/uri"}}}
+{"query": "Play content://my/recording back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://my/recording"}}}
+{"query": "Email content://my/recording to team@example.com with subject 'New Video Recording' and message 'Please find attached the video recording.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "team@example.com", "subject": "New Video Recording", "body": "Please find attached the video recording.", "attachments": ["content://my/recording"]}}}
+{"query": "Text content://my/recording to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "", "attachments": ["content://my/recording"]}}}
+{"query": "Play content://example/uri back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://example/uri"}}}
+{"query": "Play content://example/uri back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://example/uri"]}}}
+{"query": "Text content://example/uri to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://example/uri"}}}
+{"query": "Play content://data/vid_001.mp4 back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://data/vid_001.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email content://data/vid_001.mp4 to bob@example.com with subject 'Meeting Video' and message 'Please check the attached video'.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob@example.com", "subject": "Meeting Video", "body": "Please check the attached video", "attachments": ["content://data/vid_001.mp4"]}}}
+{"query": "Send content://data/vid_001.mp4 to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "", "attachments": ["content://data/vid_001.mp4"]}}}
+{"query": "Play content://user/videos/outtake.mp4 back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://user/videos/outtake.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email content://user/videos/outtake.mp4 to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://user/videos/outtake.mp4"]}}}
+{"query": "Text content://user/videos/outtake.mp4 to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://user/videos/outtake.mp4"}}}
+{"query": "Play content://example/uri back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://example/uri"}}}
+{"query": "Email content://example/uri to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "body": "content://example/uri"}}}
+{"query": "Text content://example/uri to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://example/uri"}}}
+{"query": "Play content://archive/capture.mp4 back", "answer": {"id": 0, "name": "ACTION_OPEN_CONTENT", "arguments": {"uri": "content://archive/capture.mp4", "mime_type": "video/mp4"}}}
+{"query": "Email content://archive/capture.mp4 to the team", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "the team", "attachments": ["content://archive/capture.mp4"]}}}
+{"query": "Text content://archive/capture.mp4 to my friend", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "my friend", "message": "content://archive/capture.mp4"}}}
+{"query": "Edit content://contacts/people/1001", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/1001"}}}
+{"query": "Call my friend", "answer": "I'm sorry, but I couldn't extract your friend's phone number from the request. Could you please provide the phone number?"}
+{"query": "Send content://contacts/people/1001 a text saying 'I'm on my way.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/1001", "message": "I'm on my way."}}}
+{"query": "Email my friend", "answer": {"id": 0, "name": "send_email", "arguments": {}}}
+{"query": "Show his address on the map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "his address"}}}
+{"query": "Edit content://contacts/people/2002", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/2002"}}}
+{"query": "Call the contact", "answer": "I'm sorry, but I cannot initiate a phone call because the phone number was not specified in your request. Please provide the phone number of the contact you want to call."}
+{"query": "Send content://contacts/people/2002 a text message saying 'Hello, can we talk?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/2002", "message": "Hello, can we talk?"}}}
+{"query": "Email the contact at content://contacts/people/2002", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/2002"}}}
+{"query": "Search for the address stored in the contact details for content://contacts/people/2002 on the map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "content://contacts/people/2002"}}}
+{"query": "Edit content://contacts/people/3003", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/3003"}}}
+{"query": "Call the contact's phone number", "answer": "The query does not include a specific phone number to dial."}
+{"query": "Send content://contacts/people/3003 a text saying 'Hello, I have seen your details. Please let me know if everything is okay.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/3003", "message": "Hello, I have seen your details. Please let me know if everything is okay."}}}
+{"query": "", "answer": "The provided query is empty, so no email instructions could be inferred. Please specify the recipient or other email details."}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Edit content://contacts/people/4004", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/4004"}}}
+{"query": "Call the phone number of the contact with URI content://contacts/people/4004.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/4004"}}}
+{"query": "Send the contact with URI content://contacts/people/4004 a text saying 'I'll call you later.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/4004", "message": "I'll call you later."}}}
+{"query": "Email the contact with URI content://contacts/people/4004.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/4004"}}}
+{"query": "Navigate to his address", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "his address"}}}
+{"query": "Edit content://contacts/people/5005", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/5005"}}}
+{"query": "Call him", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Send the contact at content://contacts/people/5005 a text message saying 'I'll be there soon.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/5005", "message": "I'll be there soon."}}}
+{"query": "Email my colleague", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "my colleague"}}}
+{"query": "Show my colleague's location on a map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "my colleague's location"}}}
+{"query": "Edit content://contacts/people/6006", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/6006"}}}
+{"query": "Call the phone number shown in the contact details for content://contacts/people/6006.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/6006"}}}
+{"query": "Send the contact at content://contacts/people/6006 a text saying 'I'll call you later.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/6006", "message": "I'll call you later."}}}
+{"query": "Email the person using the email address shown in the contact details for content://contacts/people/6006.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/6006"}}}
+{"query": "Show me the contact's stored address on the map.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "contact's stored address"}}}
+{"query": "Edit content://contacts/people/7007", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/7007"}}}
+{"query": "Call the contact", "answer": "I'm sorry, but I cannot determine which phone number to call. Please provide the contact's phone number."}
+{"query": "Send the contact at content://contacts/people/7007 a text saying 'I'll call you soon.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/7007", "message": "I'll call you soon."}}}
+{"query": "Email the contact at content://contacts/people/7007.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/7007"}}}
+{"query": "Navigate to the contact's address from the complete profile loaded for the contact at content://contacts/people/7007.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "content://contacts/people/7007"}}}
+{"query": "Edit content://contacts/people/8008", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/8008"}}}
+{"query": "Call the phone number from the contact information for content://contacts/people/8008.", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "content://contacts/people/8008"}}}
+{"query": "Send content://contacts/people/8008 a text message saying 'I'll call you back soon.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/8008", "message": "I'll call you back soon."}}}
+{"query": "Email the contact associated with content://contacts/people/8008", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/8008"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Edit content://contacts/people/9009", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/9009"}}}
+{"query": "Call the contact's phone number", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "contact's phone number"}}}
+{"query": "Send the contact at content://contacts/people/9009 a text saying 'I'll call you later.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/9009", "message": "I'll call you later."}}}
+{"query": "Email the contact at content://contacts/people/9009", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/9009"}}}
+{"query": "Navigate to his address", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "his address"}}}
+{"query": "Edit content://contacts/people/1010", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "content://contacts/people/1010"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Send the contact at content://contacts/people/1010 a text saying 'Let's catch up soon!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "content://contacts/people/1010", "message": "Let's catch up soon!"}}}
+{"query": "Email the contact at content://contacts/people/1010.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "content://contacts/people/1010"}}}
+{"query": "Show me the contact's address on the map.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "contact's address"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the last photo taken from the still image camera that launched successfully", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the photo I just captured from the still image camera", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the photo just taken using MIME type image/*", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the photo that was just captured", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the last photo taken", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the last photo taken with MIME type 'image/*'", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the last photo taken", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the last photo taken from the still image camera using MIME type image/*.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo using the still image camera.", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the photo captured using the still image camera that launched successfully.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Take a photo", "answer": {"id": 0, "name": "ACTION_IMAGE_CAPTURE", "arguments": {}}}
+{"query": "Select the photo captured using the still image capture app that launched successfully, with MIME type \"image/*\".", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "image/*"}}}
+{"query": "Begin recording", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Choose the recorded video file to attach from local storage.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Begin recording", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Choose a video to attach", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Begin recording the video.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Please choose a video file of MIME type \"video/*\" from your local storage to attach.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Please record my short film using the video camera that just launched successfully.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Select the recorded video for review using the MIME type 'video/*'.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Begin recording the video now.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Choose the recorded video file with MIME type \"video/*\" to attach.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Record the video and return the recorded video's URI.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Choose a video file to attach.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Begin recording video now.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Please select the recorded video file from your device.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Record the video now.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Select the recorded video file of MIME type video/* to review.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Start recording the video now.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Select the recorded video file with MIME type video/* that was captured using the launched video camera for review.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Begin recording the video now using the default save location.", "answer": {"id": 0, "name": "ACTION_VIDEO_CAPTURE", "arguments": {}}}
+{"query": "Choose the recorded video file with MIME type \"video/*\" to attach.", "answer": {"id": 0, "name": "ACTION_GET_CONTENT", "arguments": {"mime_type": "video/*"}}}
+{"query": "Send 555-123-4567 a text saying 'I couldn't reach you, please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "555-123-4567", "message": "I couldn't reach you, please call me back."}}}
+{"query": "Save 555-123-4567 as a new contact", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "555-123-4567"}}}}
+{"query": "Send 800-555-1212 a text instead saying 'I missed your call, please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "800-555-1212", "message": "I missed your call, please call me back."}}}
+{"query": "Save 800-555-1212 as a new contact", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "800-555-1212"}}}}
+{"query": "Send 212-867-5309 a text saying 'I missed your call, please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "212-867-5309", "message": "I missed your call, please call me back."}}}
+{"query": "Save 212-867-5309 as a new contact", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "212-867-5309"}}}}
+{"query": "Send 9876543210 a text message saying 'I'm unable to reach you by call, please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "9876543210", "message": "I'm unable to reach you by call, please call me back."}}}
+{"query": "Add 9876543210 as a new contact", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "9876543210"}}}}
+{"query": "Send +1 (404) 555-0100 a text message saying 'I missed your call, please call me back soon.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "+1 (404) 555-0100", "message": "I missed your call, please call me back soon."}}}
+{"query": "Save +1 (404) 555-0100 to my contacts.", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "+1 (404) 555-0100"}}}}
+{"query": "Send 010-2222-3333 a text message saying 'Please call me back when you can.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "010-2222-3333", "message": "Please call me back when you can."}}}
+{"query": "Save 010-2222-3333", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "010-2222-3333"}}}}
+{"query": "Send 020-7946-0958 a text saying 'Please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "020-7946-0958", "message": "Please call me back."}}}
+{"query": "Save 020-7946-0958 as a new contact.", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "020-7946-0958"}}}}
+{"query": "Send 07-1234-5678 a text message saying 'Please call me back as soon as possible.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "07-1234-5678", "message": "Please call me back as soon as possible."}}}
+{"query": "Save 07-1234-5678", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "07-1234-5678"}}}}
+{"query": "Send 613-555-0199 a text message saying 'I missed your call, please call me back.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "613-555-0199", "message": "I missed your call, please call me back."}}}
+{"query": "Save 613-555-0199", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "613-555-0199"}}}}
+{"query": "Send 0491 570 010 a text saying 'I'm on my way.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "0491 570 010", "message": "I'm on my way."}}}
+{"query": "Save 0491 570 010 as a new contact.", "answer": {"id": 0, "name": "ACTION_INSERT_CONTACT", "arguments": {"contact_info": {"phone": "0491 570 010"}}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hi John, are we still on for our meeting later?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hi John, are we still on for our meeting later?"}}}
+{"query": "Send an email to john.doe@example.com.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john.doe@example.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Open contact 'contact:john.doe' details.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:john.doe"}}}
+{"query": "Edit contact 'contact:john.doe'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:john.doe"}}}
+{"query": "", "answer": "I'm sorry, but I couldn't identify a phone number to dial from your request."}
+{"query": "Text test@samsung.com saying 'Hi Jane, how are you doing?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hi Jane, how are you doing?"}}}
+{"query": "Send test@samsung.com an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Open contact:jane_doe", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "jane_doe"}}}
+{"query": "Edit the contact with URI 'contact:jane_doe' to update its email address to new_email@example.com.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:jane_doe", "contact_info": {"email": "new_email@example.com"}}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Text contact:alice.smith saying 'Hi Alice, I'll see you soon.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "alice.smith", "message": "Hi Alice, I'll see you soon."}}}
+{"query": "Send 789 Maple Ave an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "789 Maple Ave"}}}
+{"query": "Navigate to 789 Maple Ave.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Maple Ave."}}}
+{"query": "Open contact:alice.smith", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "alice.smith"}}}
+{"query": "Update contact 'contact:alice.smith' by adding a phone number '555-1234'.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:alice.smith", "contact_info": {"phone": "555-1234"}}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hi, are we still meeting up later?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hi, are we still meeting up later?"}}}
+{"query": "Send test@samsung.com an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "Navigate to 789 Maple Ave.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Maple Ave."}}}
+{"query": "Open contact:bob78", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:bob78"}}}
+{"query": "Update contact with URI 'contact:bob78'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:bob78"}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hello Carol, just a friendly reminder about our meeting tomorrow.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hello Carol, just a friendly reminder about our meeting tomorrow."}}}
+{"query": "Send test@samsung.com an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "Navigate to 789 Maple Ave", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Maple Ave"}}}
+{"query": "Open the contact with email:carol@mydomain.com to see the full contact details.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "carol@mydomain.com"}}}
+{"query": "Edit the contact for email:carol@mydomain.com", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_info": {"email": "carol@mydomain.com"}}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hi Daniel, hope you’re doing well!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hi Daniel, hope you’re doing well!"}}}
+{"query": "Send 442-334-6677 an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "442-334-6677"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Open the contact details for contact:daniel_123.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:daniel_123"}}}
+{"query": "Update contact:daniel_123", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "daniel_123"}}}
+{"query": "", "answer": {"error": "Insufficient information to determine a phone number to dial."}}
+{"query": "Text test@samsung.com saying 'Hi, did you receive the email details?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hi, did you receive the email details?"}}}
+{"query": "Send test@samsung.com an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "Search for Samsung headquarters", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Samsung headquarters"}}}
+{"query": "Open the contact details for 'contact:eve.info'.", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:eve.info"}}}
+{"query": "Edit the contact with URI 'contact:eve.info'", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:eve.info"}}}
+{"query": "", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": ""}}}
+{"query": "Text contact:franklin_st saying 'I have your address as 789 Maple Ave. Is that correct?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "franklin_st", "message": "I have your address as 789 Maple Ave. Is that correct?"}}}
+{"query": "Send an email to 789 Maple Ave with the subject 'Address Information' and body 'The address is 789 Maple Ave.'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "789 Maple Ave", "subject": "Address Information", "body": "The address is 789 Maple Ave."}}}
+{"query": "Navigate to 789 Maple Ave", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Maple Ave"}}}
+{"query": "Open contact 'contact:franklin_st'", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:franklin_st"}}}
+{"query": "Update contact 'contact:franklin_st' by setting its address field to 789 Maple Ave.", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:franklin_st", "contact_info": {"address": "789 Maple Ave"}}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hi, are you available tomorrow for a coffee?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hi, are you available tomorrow for a coffee?"}}}
+{"query": "Send test@samsung.com an email", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "Show me the location of 789 Maple Ave on the map.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "789 Maple Ave"}}}
+{"query": "Open contact:grace87", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "contact:grace87"}}}
+{"query": "Update contact:grace87's information", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:grace87"}}}
+{"query": "Call 442-334-6677", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "442-334-6677"}}}
+{"query": "Text 442-334-6677 saying 'Hey, just checking in!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "442-334-6677", "message": "Hey, just checking in!"}}}
+{"query": "Send an email to the contact with URI 'contact:henry89'.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "contact:henry89"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Open contact:henry89", "answer": {"id": 0, "name": "ACTION_VIEW_CONTACT", "arguments": {"contact_uri": "henry89"}}}
+{"query": "Edit the contact with URI 'contact:henry89' details", "answer": {"id": 0, "name": "ACTION_EDIT_CONTACT", "arguments": {"contact_uri": "contact:henry89"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello, how are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello, how are you?"}}}
+{"query": "Email 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "82-10-3212-3213"}}}
+{"query": "Show 82-10-3212-3213 on map", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "82-10-3212-3213"}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Text test@samsung.com saying 'Hello, how are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hello, how are you?"}}}
+{"query": "Email test@samsung.com now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call test@samsung.com", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "test@samsung.com"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello, I just found your details.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello, I just found your details."}}}
+{"query": "Email 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "82-10-3212-3213"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello there!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello there!"}}}
+{"query": "Email 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "82-10-3212-3213"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello, how are you doing?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello, how are you doing?"}}}
+{"query": "Email 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "82-10-3212-3213"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Send a message to test@samsung.com saying 'Hello, this is a test message.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hello, this is a test message."}}}
+{"query": "Email test@samsung.com now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "", "answer": "The query does not contain a phone number to dial, so no call can be initiated."}
+{"query": "Send a text message to test@samsung.com saying 'Hello, how are you?'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hello, how are you?"}}}
+{"query": "Email test@samsung.com now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call test@samsung.com", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "test@samsung.com"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello, this is a test message.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello, this is a test message."}}}
+{"query": "Email the phone details 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"body": "phone details 82-10-3212-3213"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Text 82-10-3212-3213 saying 'Hello.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "82-10-3212-3213", "message": "Hello."}}}
+{"query": "Email 82-10-3212-3213 now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "82-10-3212-3213"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "Call 82-10-3212-3213", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "82-10-3212-3213"}}}
+{"query": "Send a message saying 'Hello there!' to test@samsung.com.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "test@samsung.com", "message": "Hello there!"}}}
+{"query": "Email test@samsung.com now", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "test@samsung.com"}}}
+{"query": "", "answer": {"id": 0, "name": "search_location", "arguments": {"query": ""}}}
+{"query": "", "answer": "The query does not specify a phone number to dial, so no call can be initiated."}
+{"query": "Search for the nearest park", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearest park"}}}
+{"query": "Find nearby restaurants", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearby restaurants"}}}
+{"query": "Find a nearby coffee shop", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearby coffee shop"}}}
+{"query": "Find the nearest airport", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearest airport"}}}
+{"query": "Search for the Statue of Liberty in New York, NY 10004, USA", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Statue of Liberty, New York, NY 10004, USA"}}}
+{"query": "Search for the Statue of Liberty", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Statue of Liberty"}}}
+{"query": "Search for nearby coffee shops", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearby coffee shops"}}}
+{"query": "Find the nearest hospital", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "nearest hospital"}}}
+{"query": "Search for the Statue of Liberty, New York, NY 10004, USA", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "Statue of Liberty, New York, NY 10004, USA"}}}
+{"query": "Search for 1600 Amphitheatre Parkway, Mountain View, CA.", "answer": {"id": 0, "name": "search_location", "arguments": {"query": "1600 Amphitheatre Parkway, Mountain View, CA"}}}
+{"query": "Text me 1600 Amphitheatre Parkway, Mountain View, CA", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "1600 Amphitheatre Parkway, Mountain View, CA"}}}
+{"query": "Email 1600 Amphitheatre Parkway, Mountain View, CA to John", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "John", "body": "1600 Amphitheatre Parkway, Mountain View, CA"}}}
+{"query": "Add an event at 1600 Amphitheatre Parkway, Mountain View, CA next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "1600 Amphitheatre Parkway, Mountain View, CA"}}}
+{"query": "Text me Central Park, New York", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Central Park, New York"}}}
+{"query": "Email Central Park, New York to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "body": "Central Park, New York"}}}
+{"query": "Add an event at Central Park, New York next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "Central Park, New York"}}}
+{"query": "Text me Eiffel Tower, Paris.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Eiffel Tower, Paris."}}}
+{"query": "Email Eiffel Tower, Paris to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "body": "Eiffel Tower, Paris"}}}
+{"query": "Add an event at Eiffel Tower, Paris next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "Eiffel Tower, Paris"}}}
+{"query": "Text me Buckingham Palace, London.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Buckingham Palace, London."}}}
+{"query": "Email Buckingham Palace, London to friend@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "body": "Buckingham Palace, London"}}}
+{"query": "Schedule an event at Buckingham Palace, London next week with the title 'Buckingham Palace Family Visit' and description 'Family gathering tour' starting at 1700000000000 and ending at 1700003600000.", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"TITLE": "Buckingham Palace Family Visit", "DESCRIPTION": "Family gathering tour", "EVENT_LOCATION": "Buckingham Palace, London", "BEGIN_TIME": 1700000000000, "END_TIME": 1700003600000}}}
+{"query": "Text me Sydney Opera House", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Sydney Opera House"}}}
+{"query": "Email the Sydney Opera House address to john@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john@example.com", "body": "Sydney Opera House address"}}}
+{"query": "Add an event at Sydney Opera House next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "Sydney Opera House"}}}
+{"query": "Text me Times Square, Manhattan", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Times Square, Manhattan"}}}
+{"query": "Email Times Square, Manhattan to John", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "John", "body": "Times Square, Manhattan"}}}
+{"query": "Add an event at Times Square, Manhattan next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "Times Square, Manhattan"}}}
+{"query": "Text me Colosseum, Rome.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Colosseum, Rome."}}}
+{"query": "Email Colosseum, Rome to John", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "John", "body": "Colosseum, Rome"}}}
+{"query": "Add an event at Colosseum, Rome next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "Colosseum, Rome"}}}
+{"query": "Text me the Taj Mahal's iconic location", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Taj Mahal's iconic location"}}}
+{"query": "Email 'The Taj Mahal can be found at its iconic location.' to John", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "John", "body": "The Taj Mahal can be found at its iconic location."}}}
+{"query": "Add an event at its iconic location next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "its iconic location"}}}
+{"query": "Text me 221B Baker Street", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "221B Baker Street"}}}
+{"query": "Email 221B Baker Street to sherlock@bakerstreet.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "sherlock@bakerstreet.com", "body": "221B Baker Street"}}}
+{"query": "Add an event at 221B Baker Street next week", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"EVENT_LOCATION": "221B Baker Street"}}}
+{"query": "Text me Statue of Liberty, New York, NY 10004, USA", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "me", "message": "Statue of Liberty, New York, NY 10004, USA"}}}
+{"query": "Please send an email to john.doe@example.com with the subject 'Statue of Liberty Location' containing the details Statue of Liberty, New York, NY 10004, USA.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "john.doe@example.com", "subject": "Statue of Liberty Location", "body": "Statue of Liberty, New York, NY 10004, USA"}}}
+{"query": "Add an event at Statue of Liberty, New York, NY 10004, USA next Friday for a sightseeing tour.", "answer": {"id": 0, "name": "ACTION_INSERT_EVENT", "arguments": {"TITLE": "Sightseeing Tour", "DESCRIPTION": "Sightseeing tour", "EVENT_LOCATION": "Statue of Liberty, New York, NY 10004, USA"}}}
+{"query": "Also text bob@example.com saying 'Just sent you an email.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "bob@example.com", "message": "Just sent you an email."}}}
+{"query": "Also text alice@example.com saying 'Let's meet at 10am tomorrow!'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "alice@example.com", "message": "Let's meet at 10am tomorrow!"}}}
+{"query": "Also text support@company.com saying 'Just sent you an email regarding an issue I'm facing.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "support@company.com", "message": "Just sent you an email regarding an issue I'm facing."}}}
+{"query": "Also text hr@company.com saying 'I just sent you an email with my job application and attached resume. Please check it out.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "hr@company.com", "message": "I just sent you an email with my job application and attached resume. Please check it out."}}}
+{"query": "Also text john.doe@example.com saying 'I arrived safely.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "john.doe@example.com", "message": "I arrived safely."}}}
+{"query": "Also text marketing@company.com saying 'Just sent you an email regarding the sale update. The sale starts tomorrow.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "marketing@company.com", "message": "Just sent you an email regarding the sale update. The sale starts tomorrow."}}}
+{"query": "Also text manager@company.com saying 'I have forwarded the update to you.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "manager@company.com", "message": "I have forwarded the update to you."}}}
+{"query": "Also send a text message to partner@example.com saying 'Just sent you an email with the attachment.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "partner@example.com", "message": "Just sent you an email with the attachment."}}}
+{"query": "Also text ceo@bigcompany.com saying 'Just sent you an email with the quarterly report. Please check your inbox.'", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "ceo@bigcompany.com", "message": "Just sent you an email with the quarterly report. Please check your inbox."}}}
+{"query": "Also text feedback@site.com saying 'I love your service'.", "answer": {"id": 0, "name": "send_message", "arguments": {"to": "feedback@site.com", "message": "I love your service"}}}
+{"query": "Email 'Hello there!' to 'lora@samsung.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "lora@samsung.com", "body": "Hello there!"}}}
+{"query": "Call +1234567890", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+1234567890"}}}
+{"query": "Email 'remind them of the meeting at 3 PM' to 'friend@example.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "friend@example.com", "body": "remind them of the meeting at 3 PM"}}}
+{"query": "Call 9876543210", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "9876543210"}}}
+{"query": "Email 'Are you coming?' to 'alice@example.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "alice@example.com", "body": "Are you coming?"}}}
+{"query": "Call +1122334455", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+1122334455"}}}
+{"query": "Email 'What's up?' to bob@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "bob@example.com", "body": "What's up?"}}}
+{"query": "Call +1987654321", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+1987654321"}}}
+{"query": "Email 'Your package has been shipped.' to 'lora@samsung.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "lora@samsung.com", "body": "Your package has been shipped."}}}
+{"query": "Call +15558889999 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+15558889999"}}}
+{"query": "Email 'Happy Birthday!' to 'lora@samsung.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "lora@samsung.com", "body": "Happy Birthday!"}}}
+{"query": "Call +14155552671", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+14155552671"}}}
+{"query": "Email the message 'Check out this photo!' with the attachment from http://example.com/photo.jpg to contact@example.com", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "contact@example.com", "body": "Check out this photo!", "attachments": ["http://example.com/photo.jpg"]}}}
+{"query": "Call +442071838750 now", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+442071838750"}}}
+{"query": "Send an email to lora@samsung.com with subject 'Verification Code' and body 'Your verification code is 123456'.", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "lora@samsung.com", "subject": "Verification Code", "body": "Your verification code is 123456"}}}
+{"query": "Call +8613800138000", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+8613800138000"}}}
+{"query": "Email 'Meeting rescheduled to tomorrow morning' to 'lora@samsung.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "lora@samsung.com", "subject": "Meeting rescheduled to tomorrow morning"}}}
+{"query": "Call +5511999999999", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+5511999999999"}}}
+{"query": "Email 'Fire drill at 4 PM, please evacuate immediately!' to 'firedept@example.com'", "answer": {"id": 0, "name": "send_email", "arguments": {"to": "firedept@example.com", "body": "Fire drill at 4 PM, please evacuate immediately!"}}}
+{"query": "Call +81312345678", "answer": {"id": 0, "name": "dial", "arguments": {"phone_number": "+81312345678"}}}

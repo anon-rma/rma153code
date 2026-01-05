@@ -1,0 +1,254 @@
+[Row    0]
+  new_query     → Merge the files you previewed into a PDF named "PreviewBundle.pdf."
+  noise_query → Merge the files you previewed to a PDF named "PreviewBundle.pdf."
+[Row    1]
+  new_query     → Please create a new image file from the selected images and name it 'BatchUpload.jpg'.
+  noise_query → Please create a new image file from the selected images and naem it 'BatchUpload.jpg'.
+[Row    2]
+  new_query     → Save that report as a new PDF document named AnnualReportCopy.pdf.
+  noise_query → Save that report as a knew PDF document named AnnualReportCopy.pdf.
+[Row    3]
+  new_query     → Please combine those clips into a new audio file named CombinedClips.mp3.
+  noise_query → Please combine those clips into a audio file named CombinedClips.mp3.
+[Row    4]
+  new_query     → Please create a new ZIP archive named WebAssets.zip containing these web assets.
+  noise_query → Please create a new ZIP archive named WebAssets.zip containing these webb assets.
+[Row    5]
+  new_query     → Please edit the PDF to add payment terms at the end.
+  noise_query → Please edit the PDF to add paymnet terms at the end.
+[Row    6]
+  new_query     → Could you update the settings.xml file to include default configurations for the database and API endpoints?
+  noise_query → Could you update the settings.xml file to include defalt configurations for the database and API endpoints?
+[Row    7]
+  new_query     → Could you crop the intro_video.mp4 video to a 16:9 aspect ratio?
+  noise_query → Could you crop the intro_video.mp4 video to a 16:9 aspect raito?
+[Row    8]
+  new_query     → Could you add a title slide to DraftDeck.pptx, please?
+  noise_query → Could you add a tile slide to DraftDeck.pptx, please?
+[Row    9]
+  new_query     → Could you edit the deck to include a title slide?
+  noise_query → Could you edit the deck too include a title slide?
+[Row   10]
+  new_query     → Can you show me some other ringtone options besides this one?
+  noise_query → Can you show me some other ringtone optios besides this one?
+[Row   11]
+  new_query     → Could I choose a different ringtone instead of fall_asleep.m4r?
+  noise_query → Could I choose a diffent ringtone instead of fall_asleep.m4r?
+[Row   12]
+  new_query     → Can I choose a different tune instead of beats.flac?
+  noise_query → Can I choose a different tune instead of beets.flac?
+[Row   13]
+  new_query     → What other audio items are available besides item 250?
+  noise_query → What other audio items are availble besides item 250?
+[Row   14]
+  new_query     → Can you show me some other ringtone options?
+  noise_query → Can you show me some other ringtone optins?
+[Row   15]
+  new_query     → Could you add an event there titled 'Acropolis Visit' with the description 'Tour the ancient site' next Saturday from 10:00 AM to 12:00 PM?
+  noise_query → Could you ad an event there titled 'Acropolis Visit' with the description 'Tour the ancient site' next Saturday from 10:00 AM to 12:00 PM?
+[Row   16]
+  new_query     → Could you please plan a five-hour hike at the Great Wall of China (Huairou District, 40.4319° N, 116.5704° E) on May 1st, starting at 8:00 AM? Title it 'Great Wall Hike' and describe it as 'A hiking session along the Great Wall.'
+  noise_query → Could you please plan a five-hour hike at the Great Wall of China (Huairou District, 40.4319° N, 116.5704° E) on May 1st, starting at 8:00 AM? Title it 'Grate Wall Hike' and describe it as 'A hiking session along the Great Wall.'
+[Row   17]
+  new_query     → Could you plan an event titled “Burj Khalifa Visit” for this Saturday from 5:00 PM to 7:00 PM, with the description “Sunset observation deck” at the Burj Khalifa?
+  noise_query → Could you plan an event titled “Burj Khalifa Visit” for this Saturday from 5:00 PM to 7:00 PM, with the description “Sunset observation dock” at the Burj Khalifa?
+[Row   18]
+  new_query     → Schedule a Colosseum tour for tomorrow at 10 AM, lasting two hours, with the description “Tour the ancient amphitheater.”
+  noise_query → Schedule a Coloseum tour for tomorrow at 10 AM, lasting two hours, with the description “Tour the ancient amphitheater.”
+[Row   19]
+  new_query     → Please plan a trip to the Smithsonian National Zoo next Saturday from 10:00 AM to 1:00 PM, titled "Zoo Visit," with the description "Family outing to the Smithsonian National Zoo."
+  noise_query → Please plan a trip two the Smithsonian National Zoo next Saturday from 10:00 AM to 1:00 PM, titled "Zoo Visit," with the description "Family outing to the Smithsonian National Zoo."
+[Row   20]
+  new_query     → Show my current alarms.
+  noise_query → Show my curent alarms.
+[Row   21]
+  new_query     → What alarms do I have set on my device?
+  noise_query → What alarms do I have set on my devcie?
+[Row   22]
+  new_query     → Could you show me all my scheduled alarms so I can confirm the one set for 8:00 AM?
+  noise_query → Could you show me all my scheduled alarms so I can conform the one set for 8:00 AM?
+[Row   23]
+  new_query     → Could you list all my alarms?
+  noise_query → Could you list all my alrams?
+[Row   24]
+  new_query     → Could you show me those alarms?
+  noise_query → Could you show me dose alarms?
+[Row   25]
+  new_query     → How much time is left on that timer?
+  noise_query → How much time is left on taht timer?
+[Row   26]
+  new_query     → Could you show me all my currently running silent timers?
+  noise_query → Could you show me all my currently running slient timers?
+[Row   27]
+  new_query     → Could you show me that timer?
+  noise_query → Could you show me that tider?
+[Row   28]
+  new_query     → Can you show me the new countdown?
+  noise_query → Can you show me the knew countdown?
+[Row   29]
+  new_query     → Show me the Focus Session timer.
+  noise_query → Shoe me the Focus Session timer.
+[Row   30]
+  new_query     → Show me my call history
+  noise_query → Show me my call histroy
+[Row   31]
+  new_query     → Show me my recent calls
+  noise_query → Show me my recnt calls
+[Row   32]
+  new_query     → Could you show me my call history since I pinged the operator?
+  noise_query → Could you show me my call story since I pinged the operator?
+[Row   33]
+  new_query     → Could you show me my missed and outgoing calls?
+  noise_query → Could you show me my mist and outgoing calls?
+[Row   34]
+  new_query     → Show me my call log so I can verify the helpline call.
+  noise_query → Show me my call lok so I can verify the helpline call.
+[Row   35]
+  new_query     → Could you pull up the full contact card, please?
+  noise_query → Could you pull up the contact card, please?
+[Row   36]
+  new_query     → Show me Lucas Wright’s contact details.
+  noise_query → Show me Lucas right’s contact details.
+[Row   37]
+  new_query     → Could you show me the details for that contact?
+  noise_query → Could you show me the detials for that contact?
+[Row   38]
+  new_query     → Please show me the details for that contact.
+  noise_query → Please show me the details four that contact.
+[Row   39]
+  new_query     → Can you show me her updated contact information?
+  noise_query → Can you show me her updated contat information?
+[Row   40]
+  new_query     → Could you show me that event?
+  noise_query → Could you show me taht event?
+[Row   41]
+  new_query     → Could you show me the booking details for the 'Photography Class'?
+  noise_query → Could you show me the booking details four the 'Photography Class'?
+[Row   42]
+  new_query     → Open the details for my Dentist Check-Up appointment.
+  noise_query → Open the details for my Denitst Check-Up appointment.
+[Row   43]
+  new_query     → Could you open the details of the Physics Group study session?
+  noise_query → Could you open the details of the Physics Group sudy session?
+[Row   44]
+  new_query     → Could you show me the appointment event?
+  noise_query → Could you shoe me the appointment event?
+[Row   45]
+  new_query     → What songs are in the 'Hotel California' playlist?
+  noise_query → What songs are in the 'Hotel Californa' playlist?
+[Row   46]
+  new_query     → Could you list the songs in the default playlist?
+  noise_query → Could you list the songs in the defualt playlist?
+[Row   47]
+  new_query     → Can you show me which songs are in this playlist?
+  noise_query → Can you show me witch songs are in this playlist?
+[Row   48]
+  new_query     → Show me the tracks in the 'Shape of You' playlist.
+  noise_query → Show me the trax in the 'Shape of You' playlist.
+[Row   49]
+  new_query     → What songs are in the current playlist?
+  noise_query → What songs are in the currant playlist?
+[Row   50]
+  new_query     → Can you show me my recent apps?
+  noise_query → Can you show me my recnet apps?
+[Row   51]
+  new_query     → Which apps have I recently used?
+  noise_query → Which aps have I recently used?
+[Row   52]
+  new_query     → Show me the apps I've used recently.
+  noise_query → Show me the apps I've uesd recently.
+[Row   53]
+  new_query     → Show my recent apps.
+  noise_query → Show my recnt apps.
+[Row   54]
+  new_query     → Which apps have I recently opened?
+  noise_query → Which apps have I recenly opened?
+[Row   55]
+  new_query     → Show me my sent emails
+  noise_query → Show me my sent emials
+[Row   56]
+  new_query     → Show me the emails I just sent
+  noise_query → Show me the emais I just sent
+[Row   57]
+  new_query     → Show me my sent emails
+  noise_query → Show me my scent emails
+[Row   58]
+  new_query     → Could you show me my Sent Mail folder?
+  noise_query → Could you show me my Sent Male folder?
+[Row   59]
+  new_query     → Show my sent messages.
+  noise_query → Show my sent mesages.
+[Row   60]
+  new_query     → Show me the reminder I just sent to John.
+  noise_query → Show me the reminder I just scent to John.
+[Row   61]
+  new_query     → Please show me my sent messages, including the one where I sent the PDF report to the CFO.
+  noise_query → Please show me my sent messages, includng the one where I sent the PDF report to the CFO.
+[Row   62]
+  new_query     → Can you show me the messages I just sent to my colleague?
+  noise_query → Can you show me the mesages I just sent to my colleague?
+[Row   63]
+  new_query     → Show me the request I just sent to my neighbor.
+  noise_query → Show me the request I just scent to my neighbor.
+[Row   64]
+  new_query     → Which websites have I visited recently?
+  noise_query → Which webistes have I visited recently?
+[Row   65]
+  new_query     → Could you show me my browsing history?
+  noise_query → Could you show me my browsing histroy?
+[Row   66]
+  new_query     → Can you show me my browsing history?
+  noise_query → Can you show me my browsing histroy?
+[Row   67]
+  new_query     → Could you show me my recent browsing history?
+  noise_query → Could you shoe me my recent browsing history?
+[Row   68]
+  new_query     → Show me my recent web activity.
+  noise_query → Show me my recent web actvity.
+[Row   69]
+  new_query     → Could you play that track on Spotify?
+  noise_query → Could you play that trak on Spotify?
+[Row   70]
+  new_query     → Play that piece.
+  noise_query → Play that peace.
+[Row   71]
+  new_query     → Could you play 'Marry You', please?
+  noise_query → Could you paly 'Marry You', please?
+[Row   72]
+  new_query     → Please play the first piece.
+  noise_query → Please play the first peace.
+[Row   73]
+  new_query     → Could you play that track, please?
+  noise_query → Could you ply that track, please?
+[Row   74]
+  new_query     → Play the muted game trailer.
+  noise_query → Play the mooted game trailer.
+[Row   75]
+  new_query     → Play the muted news report.
+  noise_query → Play the mute news report.
+[Row   76]
+  new_query     → Could you play that video for me?
+  noise_query → Could you play that video four me?
+[Row   77]
+  new_query     → Please play the edited tutorial clip.
+  noise_query → Please play the edited tuorial clip.
+[Row   78]
+  new_query     → Could you play the sample video for me?
+  noise_query → Could you play the smaple video for me?
+[Row   79]
+  new_query     → Could you show me where that address is on the map?
+  noise_query → Could you show me ware that address is on the map?
+[Row   80]
+  new_query     → Can you locate that address for me?
+  noise_query → Can you locate that addess for me?
+[Row   81]
+  new_query     → What’s the address of the Community Center?
+  noise_query → What’s the adress of the Community Center?
+[Row   82]
+  new_query     → Can you show me where that address is on the map?
+  noise_query → Can you show me where that addres is on the map?
+[Row   83]
+  new_query     → Where is the event located exactly?
+  noise_query → Where is the event located exacty?
+
+Saved TSV with new columns → it4_complex_1_tc_filtered_gen_noise.tsv

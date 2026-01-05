@@ -1,0 +1,792 @@
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.89
+All        Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.89
+All        Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.89
+All        Accuracy : 0.89
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.59
+All        Accuracy : 0.59
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.67
+All        Accuracy : 0.67
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.63
+All        Accuracy : 0.63
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for it2_init.tsv, rewrite
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it2_init.tsv, history
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it3_init.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it3_init.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it4_init.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it4_init.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it5_init.tsv, rewrite
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it5_init.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.68
+----------------------------------------
+
+## Performance for it2_init.tsv, history
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it2_init.tsv, rewrite
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it3_init.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it3_init.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it4_init.tsv, history
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it4_init.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+----------------------------------------
+
+## Performance for it5_init.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+----------------------------------------
+
+## Performance for it5_init.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.8
+----------------------------------------
+
+## Performance for it2_init.tsv, rewrite
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it2_init.tsv, history
+Plan       Accuracy : 0.83
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.67
+----------------------------------------
+
+## Performance for it3_init.tsv, history
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.71
+All        Accuracy : 0.71
+----------------------------------------
+
+## Performance for it3_init.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it4_init.tsv, rewrite
+Plan       Accuracy : 0.9
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for it4_init.tsv, history
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.68
+All        Accuracy : 0.68
+----------------------------------------
+
+## Performance for it5_init.tsv, rewrite
+Plan       Accuracy : 0.87
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.75
+----------------------------------------
+
+## Performance for it5_init.tsv, history
+Plan       Accuracy : 0.82
+Arguments  Accuracy : 0.62
+All        Accuracy : 0.61
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.93
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.73
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.86
+All        Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.71
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.8
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.89
+Arguments  Accuracy : 0.66
+All        Accuracy : 0.63
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.83
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for turn2.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.84
+All        Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn2.tsv, history
+Plan       Accuracy : 0.91
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+----------------------------------------
+
+## Performance for turn3.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.84
+All        Accuracy : 0.84
+----------------------------------------
+
+## Performance for turn3.tsv, history
+Plan       Accuracy : 0.94
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn4.tsv, rewrite
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.83
+----------------------------------------
+
+## Performance for turn4.tsv, history
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for turn5.tsv, rewrite
+Plan       Accuracy : 0.92
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for turn5.tsv, history
+Plan       Accuracy : 0.86
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.66
+----------------------------------------
+
+## Performance for it2_NR_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.83
+All        Accuracy : 0.83
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 1.0
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.89
+All        Accuracy : 0.89
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.89
+All        Accuracy : 0.89
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, rewrite
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.88
+All        Accuracy : 0.88
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for it2_NR_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.85
+All        Accuracy : 0.85
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.76
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.65
+All        Accuracy : 0.65
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.73
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.77
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.74
+All        Accuracy : 0.74
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for it3_complex_1_tc.tsv, history
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.66
+All        Accuracy : 0.66
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.87
+All        Accuracy : 0.87
+----------------------------------------
+
+## Performance for it4_complex_1_tc.tsv, history
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.88
+All        Accuracy : 0.88
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, rewrite
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.87
+All        Accuracy : 0.86
+----------------------------------------
+
+## Performance for it4_complex_2_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+----------------------------------------
+
+## Performance for it5_complex_1_tc.tsv, history
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.9
+All        Accuracy : 0.9
+----------------------------------------
+
+## Performance for it5_complex_2_tc.tsv, history
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.75
+All        Accuracy : 0.75
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, rewrite
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it2_NR_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.82
+All        Accuracy : 0.82
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.95
+Arguments  Accuracy : 0.72
+All        Accuracy : 0.72
+----------------------------------------
+
+## Performance for it5_complex_3_tc.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.71
+All        Accuracy : 0.71
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.79
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it2_NR_tc.tsv, history
+Plan       Accuracy : 0.98
+Arguments  Accuracy : 0.81
+All        Accuracy : 0.81
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.77
+All        Accuracy : 0.76
+----------------------------------------
+
+## Performance for it2_nonNR_tc.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.73
+All        Accuracy : 0.72
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, rewrite
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.78
+All        Accuracy : 0.78
+----------------------------------------
+
+## Performance for it3_nonNR_tc.tsv, history
+Plan       Accuracy : 0.97
+Arguments  Accuracy : 0.71
+All        Accuracy : 0.71
+----------------------------------------
+
+## Performance for it4_nonNR_tc.tsv, history
+Plan       Accuracy : 0.96
+Arguments  Accuracy : 0.69
+All        Accuracy : 0.69
+----------------------------------------
+
+## Performance for it5_nonNR_tc.tsv, history
+Plan       Accuracy : 0.99
+Arguments  Accuracy : 0.7
+All        Accuracy : 0.7
+----------------------------------------

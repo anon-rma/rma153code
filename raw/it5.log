@@ -1,0 +1,428 @@
+[Row    0]
+  query     → Create a new HTML file named HomePage.html similar to that HTML document
+  new_query → Please create a new HTML file named HomePage.html that follows the same structure as the currently open document.
+  rewrited_query      → Create a new HTML file named HomePage.html similar to content://documents/webpage/index.html
+  new_rewrited_query  → Please create a new HTML file named HomePage.html based on the document at content://documents/webpage/index.html.
+
+[Row    1]
+  query     → Create a new ZIP archive for those web assets called WebAssets.zip
+  new_query → Create a ZIP file named WebAssets.zip containing those web assets.
+  rewrited_query      → Create a new ZIP archive for the HTML, CSS, and JS files called WebAssets.zip
+  new_rewrited_query  → Create a ZIP file named WebAssets.zip containing the HTML, CSS, and JavaScript files.
+
+[Row    2]
+  query     → Create that PowerPoint slideshow file named Slides.ppt then
+  new_query → Please create a PowerPoint slideshow file named “Slides.ppt.”
+  rewrited_query      → Create a PowerPoint slideshow file named Slides.ppt then
+  new_rewrited_query  → Please create a PowerPoint slideshow file named “Slides.ppt.”
+
+[Row    3]
+  query     → Merge them into a new text document called CombinedAnalysis.txt
+  new_query → Please merge all the selected text files into a single document named CombinedAnalysis.txt.
+  rewrited_query      → Merge several text files into a new text document called CombinedAnalysis.txt
+  new_rewrited_query  → Combine all the selected text files into a new document called CombinedAnalysis.txt.
+
+[Row    4]
+  query     → Create a new PDF document named HolidayCollage.pdf for those images.
+  new_query → Could you create a PDF named HolidayCollage.pdf using these images?
+  rewrited_query      → Create a new PDF document named HolidayCollage.pdf for content://gallery/holiday1.jpg, content://gallery/holiday2.jpg, content://gallery/holiday3.jpg, and content://gallery/holiday4.jpg.
+  new_rewrited_query  → Please create a PDF named HolidayCollage.pdf containing the images content://gallery/holiday1.jpg, content://gallery/holiday2.jpg, content://gallery/holiday3.jpg, and content://gallery/holiday4.jpg.
+
+[Row    5]
+  query     → Edit that slide deck to add a title slide
+  new_query → Please edit the slide deck to add a title slide.
+  rewrited_query      → Edit content://documents/DraftDeck.pptx to add a title slide
+  new_rewrited_query  → Please add a title slide to content://documents/DraftDeck.pptx.
+
+[Row    6]
+  query     → Edit that draft to include an introductory paragraph.
+  new_query → Please edit the draft to include an introductory paragraph.
+  rewrited_query      → Edit content://documents/DraftPage.html to include an introductory paragraph.
+  new_rewrited_query  → Please edit the file at content://documents/DraftPage.html to include an introductory paragraph.
+
+[Row    7]
+  query     → Edit that video to add an opening title
+  new_query → Please add an opening title to the intro video.
+  rewrited_query      → Edit content://videos/intro_video.mp4 to add an opening title
+  new_rewrited_query  → Please add an opening title to the video at content://videos/intro_video.mp4.
+
+[Row    8]
+  query     → Insert a new entry `<timeout>30</timeout>` into that XML config file
+  new_query → Add `<timeout>30</timeout>` to the settings.xml configuration file.
+  rewrited_query      → Insert a new entry `<timeout>30</timeout>` into content://documents/settings.xml XML config file
+  new_rewrited_query  → Add `<timeout>30</timeout>` to the XML config file at content://documents/settings.xml.
+
+[Row    9]
+  query     → Edit that archive to add a logs.txt file containing the latest build logs.
+  new_query → Please update the archive to include a logs.txt file with the latest build logs.
+  rewrited_query      → Edit content://archives/archive.zip to add a logs.txt file containing the latest build logs.
+  new_rewrited_query  → Please edit the ZIP archive at content://archives/archive.zip to include a logs.txt file containing the latest build logs.
+
+[Row   10]
+  query     → Give me a chance to choose a different tone instead of that raw audio file.
+  new_query → Could you let me choose a different ringtone instead of that raw audio file?
+  rewrited_query      → Give me a chance to choose a different tone instead of content://media/external/raw/media/12.
+  new_rewrited_query  → Could you let me choose a different ringtone instead of the file at content://media/external/raw/media/12?
+
+[Row   11]
+  query     → I want to try a different ringtone than that clip
+  new_query → I’d like to try a different ringtone.
+  rewrited_query      → I want to try a different ringtone than content://com.android.providers.media.documents/document/audio%3A28.
+  new_rewrited_query  → Please switch my ringtone to the clip at content://com.android.providers.media.documents/document/audio%3A28.
+
+[Row   12]
+  query     → Let me pick a different ringtone instead of that AIFF file
+  new_query → I’d like to choose a different ringtone instead of that AIFF file.
+  rewrited_query      → Let me pick a different ringtone instead of content://storage/emulated/0/MM/ringtone.aiff
+  new_rewrited_query  → I’d like to choose a different ringtone instead of the one at content://storage/emulated/0/MM/ringtone.aiff.
+
+[Row   13]
+  query     → Can I pick another ringtone instead of that track?
+  new_query → Could I choose a different ringtone instead of that track?
+  rewrited_query      → Can I pick another ringtone instead of content://media/internal/audio/media/45.mp3?
+  new_rewrited_query  → Could I choose a different ringtone instead of the one at content://media/internal/audio/media/45.mp3?
+
+[Row   14]
+  query     → Let me select a new ringtone instead of that audio ID 60
+  new_query → I’d like to choose a new ringtone instead of the one with audio ID 60.
+  rewrited_query      → Let me select a new ringtone instead of audio ID 60.
+  new_rewrited_query  → Could you help me pick a new ringtone instead of audio ID 60?
+
+[Row   15]
+  query     → Create a photography session there tomorrow at sunrise for one hour titled Acropolis Photo Shoot with description Capture sunrise at the Parthenon
+  new_query → Could you schedule a one-hour photography session at the Acropolis in Athens tomorrow at sunrise? Please title it “Acropolis Photo Shoot” and set the description to “Capture the sunrise at the Parthenon.”
+  rewrited_query      → Create a photography session at Acropolis, Athens 105 58, Greece tomorrow at sunrise for one hour titled Acropolis Photo Shoot with description Capture sunrise at the Parthenon
+  new_rewrited_query  → Schedule a one-hour photography session at the Acropolis (Athens 105 58, Greece) tomorrow at sunrise, titled “Acropolis Photo Shoot,” with the description “Capture the sunrise at the Parthenon.”
+
+[Row   16]
+  query     → Plan an event called 'Meetup at Grand Central' with description 'Coffee with Alex' at that location tomorrow at 3 PM to 4 PM
+  new_query → Plan an event called 'Meetup at Grand Central' with the description 'Coffee with Alex' at that location tomorrow from 3 PM to 4 PM.
+  rewrited_query      → Plan an event called 'Meetup at Grand Central' with description 'Coffee with Alex' at Grand Central Terminal, 89 E 42nd St, New York, NY 10017, USA tomorrow at 3 PM to 4 PM
+  new_rewrited_query  → Plan an event called 'Meetup at Grand Central' at Grand Central Terminal (89 E 42nd St, New York, NY 10017, USA) tomorrow from 3 PM to 4 PM with the description 'Coffee with Alex'.
+
+[Row   17]
+  query     → Schedule a guided group tour there this Friday at 3 PM for two hours titled Sagrada Familia Guided Tour with description Group tour of the church
+  new_query → Schedule a two-hour guided group tour of the Sagrada Família this Friday at 3 PM, titled "Sagrada Familia Guided Tour" with the description "Group tour of the church."
+  rewrited_query      → Schedule a guided group tour at Sagrada Família, Carrer de Mallorca, 401, 08013 Barcelona, Spain this Friday at 3 PM for two hours titled Sagrada Familia Guided Tour with description Group tour of the church
+  new_rewrited_query  → Schedule a two-hour guided group tour at Sagrada Família, Carrer de Mallorca 401, 08013 Barcelona, Spain, this Friday at 3 PM, titled "Sagrada Família Guided Tour" with the description "Group tour of the church."
+
+[Row   18]
+  query     → Add an event titled 'Church Visit' with description 'Visit Sagrada Familia' at that address on July 15 from 10 AM to 11:30 AM
+  new_query → Add an event titled "Church Visit" with the description "Visit the Sagrada Familia" at that address on July 15th from 10:00 AM to 11:30 AM.
+  rewrited_query      → Add an event titled 'Church Visit' with description 'Visit Sagrada Familia' at Carrer de Mallorca, 401, 08013 Barcelona, Spain on July 15 from 10 AM to 11:30 AM
+  new_rewrited_query  → Add an event titled "Church Visit" with the description "Visit the Sagrada Familia" at Carrer de Mallorca 401, 08013 Barcelona, Spain, on July 15th from 10:00 AM to 11:30 AM.
+
+[Row   19]
+  query     → Show that medicine alarm
+  new_query → Could you show me the medicine reminder alarm?
+  rewrited_query      → Show 'alarm_no1' medicine alarm
+  new_rewrited_query  → Please display my medicine alarm (alarm_no1).
+
+[Row   20]
+  query     → Show that midnight system log check alarm
+  new_query → Show the system log check alarm scheduled for midnight.
+  rewrited_query      → Show alarm_no6 at 12:00 AM, 'System log check' alarm
+  new_rewrited_query  → Show alarm_no6, the "System log check" alarm scheduled for 12:00 AM.
+
+[Row   21]
+  query     → Could you show me the current list of alarms?
+  new_query → Could you show me my current alarms?
+  rewrited_query      → Could you show me alarm_id: 1 - 7:00 AM, Daily; alarm_id: 2 - 8:30 AM, Daily; alarm_id: 3 - 6:00 AM, Monday–Friday?
+  new_rewrited_query  → Here are your current alarms: Alarm 1 — 7:00 AM (daily); Alarm 2 — 8:30 AM (daily); Alarm 3 — 6:00 AM (Monday–Friday).
+
+[Row   22]
+  query     → Show that midnight alarm
+  new_query → Show me the midnight alarm you set.
+  rewrited_query      → Show alarm_id: alarm_no2 - 12:00 AM.
+  new_rewrited_query  → Display the alarm with ID alarm_no2 (12:00 AM).
+
+[Row   23]
+  query     → Please display all alarms to confirm the change on that alarm.
+  new_query → Please show me all alarms so I can confirm the change to that alarm.
+  rewrited_query      → Please display all alarms to confirm the change on alarm_id: 7 - 5:30 PM (“Evening Jog”; no repeat).
+  new_rewrited_query  → Please show me all alarms so I can confirm the change to alarm #7 (5:30 PM, “Evening Jog,” no repeat).
+
+[Row   24]
+  query     → Show that timer
+  new_query → Show me the timer.
+  rewrited_query      → Show Your 90-second timer
+  new_rewrited_query  → Show me the 90-second timer.
+
+[Row   25]
+  query     → Could you show those timers?
+  new_query → Could you show me all the timers you've set?
+  rewrited_query      → Could you show the 10-minute timer?
+  new_rewrited_query  → Can you display my active timers?
+
+[Row   26]
+  query     → Open his contact card
+  new_query → Open Jack’s contact card.
+  rewrited_query      → Open content://contacts/people/jackp contact card
+  new_rewrited_query  → Open the contact card at content://contacts/people/jackp.
+
+[Row   27]
+  query     → Open his contact record
+  new_query → Open Jack’s contact record.
+  rewrited_query      → Open content://contacts/people/jackp contact record
+  new_rewrited_query  → Open the contact record at content://contacts/people/jackp.
+
+[Row   28]
+  query     → Open that contact
+  new_query → Please open that contact.
+  rewrited_query      → Open the contact with URI content://contacts/people/1011
+  new_rewrited_query  → Please open the contact at content://contacts/people/1011.
+
+[Row   29]
+  query     → Show me her contact details
+  new_query → Show me Kate L.'s contact details.
+  rewrited_query      → Show me Kate L.’s contact info (content://contacts/people/kate_l) contact details
+  new_rewrited_query  → Show me Kate L.'s contact info (content://contacts/people/kate_l).
+
+[Row   30]
+  query     → Open her contact details
+  new_query → Open Sarah Connor's contact details
+  rewrited_query      → Open content://contacts/people/sarah_connor contact details
+  new_rewrited_query  → Open the contact details at content://contacts/people/sarah_connor
+
+[Row   31]
+  query     → Show me that Podcast Recording.
+  new_query → Show me the Podcast Recording event details.
+  rewrited_query      → Show me content://calendar/event/7.
+  new_rewrited_query  → Show me the event details at content://calendar/event/7.
+
+[Row   32]
+  query     → Display details for that Football Match event.
+  new_query → Could you display the details for that football match event?
+  rewrited_query      → Display details for content://calendar/event/4 Football Match event.
+  new_rewrited_query  → Please show the details for the football match event at content://calendar/event/4.
+
+[Row   33]
+  query     → Display that event.
+  new_query → Could you show me the appointment we scheduled?
+  rewrited_query      → Display content://calendar/event/2.
+  new_rewrited_query  → Please display the appointment at content://calendar/event/2.
+
+[Row   34]
+  query     → Show me the event I just made.
+  new_query → Please show me the event I just created.
+  rewrited_query      → Show me content://calendar/event/10.
+  new_rewrited_query  → Please show me the event at content://calendar/event/10.
+
+[Row   35]
+  query     → Open that event for me.
+  new_query → Can you open the Team Offsite event for me?
+  rewrited_query      → Open content://calendar/event/8 for me.
+  new_rewrited_query  → Please open the Team Offsite event (content://calendar/event/8).
+
+[Row   36]
+  query     → What's in this playlist
+  new_query → What songs are on this playlist?
+  rewrited_query      → What's in 'Hey Jude - The Beatles' playlist
+  new_rewrited_query  → What songs are on the 'Hey Jude – The Beatles' playlist?
+
+[Row   37]
+  query     → Show me that playlist's songs
+  new_query → Show me the songs in that playlist.
+  rewrited_query      → Show me deezer:track:987654321 playlist's songs
+  new_rewrited_query  → Show me the songs in the playlist deezer:track:987654321.
+
+[Row   38]
+  query     → What tracks are in that playlist?
+  new_query → Which tracks are in that playlist?
+  rewrited_query      → What tracks are in 'Top 50' playlist?
+  new_rewrited_query  → Which tracks are in the 'Top 50' playlist?
+
+[Row   39]
+  query     → What tracks are included in that playlist?
+  new_query → What tracks are on that playlist?
+  rewrited_query      → What tracks are included in Stairway to Heaven playlist?
+  new_rewrited_query  → What tracks are on the 'Stairway to Heaven' playlist?
+
+[Row   40]
+  query     → Show me the songs in the playlist that's currently playing.
+  new_query → Show me the songs in the playlist that’s playing right now.
+  rewrited_query      → Show me the songs in 'default player playlist'.
+  new_rewrited_query  → Show me the songs in the default player’s current playlist.
+
+[Row   41]
+  query     → Can you show me which apps I opened before Excel?
+  new_query → Could you show me which apps I opened before Excel?
+  rewrited_query      → Can you show me which apps I opened before Microsoft Excel?
+  new_rewrited_query  → Could you show me which apps I opened before Microsoft Excel?
+
+[Row   42]
+  query     → Display the apps I opened recently.
+  new_query → Show me the apps I opened recently.
+  rewrited_query      → Display Calculator; Notes; Weather; Clock.
+  new_rewrited_query  → Show me Calculator, Notes, Weather, and Clock.
+
+[Row   43]
+  query     → Can you show me the apps I've opened recently, including that one?
+  new_query → Please list the apps I’ve opened recently, including the Date & Time Settings app.
+  rewrited_query      → Can you show me the apps I've opened recently, including Date & time settings?
+  new_rewrited_query  → Please list my recently opened apps and include the Date & Time Settings app.
+
+[Row   44]
+  query     → I've opened that spreadsheet tool, what other apps have I used recently?
+  new_query → I’ve just opened the spreadsheet tool; which other apps have I used recently?
+  rewrited_query      → I've opened Microsoft Excel, what other apps have I used recently?
+  new_rewrited_query  → I’ve just opened Microsoft Excel; which other apps have I used recently?
+
+[Row   45]
+  query     → Could you pull up the apps I've run recently after launching that app?
+  new_query → Can you show me my recently used apps since I launched that app?
+  rewrited_query      → Could you pull up the apps I've run recently after launching Microsoft Word?
+  new_rewrited_query  → Can you show me my recently used apps since I launched Microsoft Word?
+
+[Row   46]
+  query     → Open that RFQ Submission email in my sent mail.
+  new_query → Open the 'RFQ Submission' email in my Sent folder.
+  rewrited_query      → Open the RFQ Submission I sent to contact@vendor.org email in my sent mail.
+  new_rewrited_query  → Open the 'RFQ Submission' email I sent to contact@vendor.org from my Sent folder.
+
+[Row   47]
+  query     → Show the email where I attached that screenshot
+  new_query → Show me the email where I attached that screenshot.
+  rewrited_query      → Show the email where I attached file:///screenshot.png
+  new_rewrited_query  → Show me the email where I attached the screenshot located at file:///screenshot.png.
+
+[Row   48]
+  query     → Can you show me that sent message?
+  new_query → Could you show me the message that was sent to my neighbor?
+  rewrited_query      → Can you show me +447312345678 – 'Could you feed my cat while I'm away?'?
+  new_rewrited_query  → Could you show me the message sent to +44 7312 345678: 'Could you feed my cat while I'm away?'
+
+[Row   49]
+  query     → Display that quote I just sent.
+  new_query → Show me the quote I just sent.
+  rewrited_query      → Display the motivational quote I just sent.
+  new_rewrited_query  → Show me the motivational quote I just sent.
+
+[Row   50]
+  query     → Display the message I sent to tech support.
+  new_query → Show me the message I sent to tech support.
+  rewrited_query      → Display 'Printer is jammed on floor three.'.
+  new_rewrited_query  → Please display 'Printer is jammed on floor three.'
+
+[Row   51]
+  query     → Show that reminder I sent.
+  new_query → Show me the reminder I sent.
+  rewrited_query      → Show the reminder I sent to John at +15551234567 saying 'Don't forget the meeting at 3pm today.'
+  new_rewrited_query  → Show me the reminder I sent to John at +15551234567 that says 'Don't forget the meeting at 3pm today.'
+
+[Row   52]
+  query     → Show me that report message
+  new_query → Show me the confirmation message for the PDF report delivery.
+  rewrited_query      → Show me CFO +4915176543210 – 'PDF report delivered: https://reports.example.com/q1.pdf' message
+  new_rewrited_query  → Show me the confirmation message for the PDF report delivered to the CFO at +49 151 76543210 (https://reports.example.com/q1.pdf).
+
+[Row   53]
+  query     → Display my browsing history
+  new_query → Show me my browsing history
+  rewrited_query      → Display my recent browsing sessions
+  new_rewrited_query  → Show me my recent browsing history
+
+[Row   54]
+  query     → Show me my browsing activity
+  new_query → Could you show me my browsing activity?
+  rewrited_query      → Show me Google Search – 'customer feedback form template examples', SurveyMonkey – Sample surveys, Typeform – Feedback form designs, and Smartsheet – Survey templates.
+  new_rewrited_query  → Show me my browsing activity, including searches for 'customer feedback form template examples' on Google, sample surveys on SurveyMonkey, feedback form designs on Typeform, and survey templates on Smartsheet.
+
+[Row   55]
+  query     → Can you show my recent browsing history?
+  new_query → Can you show me my recent browsing history?
+  rewrited_query      → Can you show my recent browsing record?
+  new_rewrited_query  → Could you show me my recent browsing activity?
+
+[Row   56]
+  query     → Play that tune.
+  new_query → Could you play that tune?
+  rewrited_query      → Play Take the A Train.
+  new_rewrited_query  → Play 'Take the A Train'.
+
+[Row   57]
+  query     → Play that last track.
+  new_query → Could you play the last track?
+  rewrited_query      → Play Get Lucky.
+  new_rewrited_query  → Play 'Get Lucky'.
+
+[Row   58]
+  query     → Start playing that piece with Spotify.
+  new_query → Can you play that piece on Spotify?
+  rewrited_query      → Start playing Canon in D with Spotify.
+  new_rewrited_query  → Can you play Canon in D on Spotify?
+
+[Row   59]
+  query     → Could you play that track?
+  new_query → Could you play that track?
+  rewrited_query      → Could you play Heartbeats?
+  new_rewrited_query  → Could you play 'Heartbeats'?
+
+[Row   60]
+  query     → Play that tune.
+  new_query → Can you play that tune?
+  rewrited_query      → Play Weightless.
+  new_rewrited_query  → Play "Weightless," please.
+
+[Row   61]
+  query     → Play that trimmed sale ad
+  new_query → Could you play the trimmed sale ad?
+  rewrited_query      → Play content://ads/sale.mp4.
+  new_rewrited_query  → Play content://ads/sale.mp4 from 0.5s to 25s.
+
+[Row   62]
+  query     → Play that extracted 30–90 second clip
+  new_query → Play the 30 to 90-second clip we extracted.
+  rewrited_query      → Play content://sports/match_highlight_muted.mp4
+  new_rewrited_query  → Play the file content://sports/match_highlight_muted.mp4.
+
+[Row   63]
+  query     → Play that video
+  new_query → Play the lecture video, please.
+  rewrited_query      → Play content://files/lecture.mp4
+  new_rewrited_query  → Play content://files/lecture.mp4
+
+[Row   64]
+  query     → Play the cartoon segment
+  new_query → Could you play that cartoon segment?
+  rewrited_query      → Play content://kids/cartoon.mp4 segment
+  new_rewrited_query  → Play the segment from content://kids/cartoon.mp4.
+
+[Row   65]
+  query     → Play the trimmed music video
+  new_query → Play the trimmed version of the music video
+  rewrited_query      → Play content://music/video.mp4 shortened video
+  new_rewrited_query  → Play the trimmed video at content://music/video.mp4
+
+[Row   66]
+  query     → Can you show me where that Executive Lounge is on the map?
+  new_query → Could you show me where the Executive Lounge is located on the map?
+  rewrited_query      → Can you show me where the Executive Lounge is on the map?
+  new_rewrited_query  → Could you show me the location of the Executive Lounge on the map?
+
+[Row   67]
+  query     → Open that address on map
+  new_query → Can you show me that address on a map?
+  rewrited_query      → Open 789 Vinegar Hill Rd on map
+  new_rewrited_query  → Show me 789 Vinegar Hill Rd on a map.
+
+[Row   68]
+  query     → Can you show me that contact’s address on a map?
+  new_query → Could you show me that contact's address on a map?
+  rewrited_query      → Can you show me content://contacts/people/matthew’s address on a map?
+  new_rewrited_query  → Could you show me the address for content://contacts/people/matthew on a map?
+
+[Row   69]
+  query     → Show me where that room is.
+  new_query → Could you show me where that room is located?
+  rewrited_query      → Show me where Room 202 is.
+  new_rewrited_query  → Could you show me where Room 202 is located?
+
+[Row   70]
+  query     → Can you locate that on a map for me?
+  new_query → Could you show me where that is on a map?
+  rewrited_query      → Can you locate 42 Wallaby Way, Sydney on a map for me?
+  new_rewrited_query  → Could you show me where 42 Wallaby Way, Sydney is on a map?
+
+
+Saved TSV with new columns → it5_complex_1_tc_filtered_gen.tsv

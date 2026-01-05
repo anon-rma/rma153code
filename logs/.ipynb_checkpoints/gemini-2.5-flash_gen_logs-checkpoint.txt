@@ -1,0 +1,10 @@
+[iteration data] plan_count: 41, total_len: 1885
+[iteration data] plan_count: 41, total_len: 1885
+[iteration data] plan_count: 41, total_len: 1885
+[s4_integrate] plan_count: 33, total_len: 2867
+[redundancy] plan_count: 7, total_len: 1474
+[balanced] plan_count: 41, total_len: 1858
+[s4_integrate] plan_count: 33, total_len: 2867
+[s4_integrate] plan_count: 33, total_len: 2867
+[redundancy] plan_count: 7, total_len: 1476
+[balanced] plan_count: 41, total_len: 1856
